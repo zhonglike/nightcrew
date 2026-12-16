@@ -1,0 +1,5 @@
+killed -9 with 3 tasks completed: ['broken_link-029bd94cf719', 'missing_doc-b889cde2ce3d', 'trailing_ws-02a045e07372']
+stopped: queue drained; completed=15 tokens=21 cycles=2 heartbeats=0
+report: /tmp/nightcrew-kill-1_2f5jn6/run/shift-report.md
+in-flight task re-run once after kill: ['trailing_ws-27c006e5d09e']
+PASS: 15 tasks completed, no completed task re-executed after kill -9, dual logs identical, report at /tmp/nightcrew-kill-1_2f5jn6/run/shift-report.md
