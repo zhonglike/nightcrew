@@ -1,0 +1,2 @@
+stopped: duration elapsed; completed=7 tokens=21 cycles=5 heartbeats=4
+report: runs/demo-shift/shift-report.md
