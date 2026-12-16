@@ -1,0 +1,68 @@
+# Night Crew — Autonomous Repo Night Shift
+
+Built during the WeMakeDevs **Night Shift** hackathon window
+(2026-12-17 02:31 – 2026-12-24 02:29 CST). A four-agent maintenance crew
+that works a repository backlog unattended overnight and leaves an
+auditable shift report in the morning.
+
+## The crew
+
+| Agent | Role |
+|---|---|
+| **Triage** （分诊） | Scans the repo: broken relative links, trailing whitespace, TODO/FIXME, missing README/LICENSE. Classifies, dedups, prioritizes. |
+| **Fixer** （修复） | Applies low-risk deterministic fixes (unambiguous link rewrites, whitespace) to a **working copy**, verifies each fix, rolls back on failure. Ambiguous or judgment calls go to a human queue — never guessed. |
+| **Auditor** （审计） | Writes the shift report: done with evidence, left-for-human, failed/rolled-back, tokens spent. |
+| **Captain** （值班长） | Queue + atomic checkpoint + token hard cap + stop conditions (queue drained / budget / consecutive failures / duration). |
+
+## Pull-the-plug proof
+
+Every completed task id is persisted to an atomic JSON checkpoint
+(tmp + fsync + `os.replace`) **before** the next task starts. Kill the
+process with `kill -9` mid-shift, run the same command again, and it
+resumes: completed tasks are never re-executed (exactly-once); the one
+task in flight at the kill may run twice, and fixers are idempotent.
+Logs are written to two files with monotonic sequence numbers, so gaps
+are visible and the copies can be diffed.
+
+```bash
+python3 tests/kill_smoke.py   # kill -9 mid-shift, resume, assert no redo
+```
+
+## Unattended ≥6h mode
+
+```bash
+PYTHONPATH=src python3 -m nightcrew.cli run \
+  --target <repo> --run-dir runs/night1 \
+  --duration-hours 6 --max-tokens 200000 --heartbeat-seconds 300
+```
+
+Watch mode is observe-only: no stdin, no prompts. After the queue
+drains it heartbeats and re-scans in cycles until the duration elapses.
+Token spending has a hard cap; on exhaustion the crew stops rather
+than overspending. Model access is a deterministic mock by default
+(zero paid API); a local Ollama model can be enabled with
+`NIGHTCREW_OLLAMA_URL` / `NIGHTCREW_OLLAMA_MODEL`.
+
+## Quick start (demo)
+
+```bash
+PYTHONPATH=src python3 -m nightcrew.cli seed runs/demo-target
+PYTHONPATH=src python3 -m nightcrew.cli run \
+  --target runs/demo-target --run-dir runs/demo-shift
+cat runs/demo-shift/shift-report.md
+PYTHONPATH=src python3 -m unittest discover -s tests   # 9 tests
+```
+
+Stdlib only, Python 3.10+. Fixes land in `<run-dir>/work-repo/`;
+the target repo is never modified in place.
+
+## Hackathon mapping (pending owner approval)
+
+- **Tirion**: the four agents are defined in `AGENTS.md` for creation
+  in Tirion during the contest window.
+- **Omega**: the unattended run executes the same CLI; logs +
+  checkpoint + shift report are the run evidence.
+- **SonarQube Cloud**: `sonar-project.properties` is ready; project
+  creation and the main-branch quality gate happen after approval.
+- This entry is fully independent from any other hackathon entry:
+  no shared code, repo, agents, or narrative.
