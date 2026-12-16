@@ -1,0 +1,11 @@
+build_start 2026-12-17 05:46:43 CST
+2026-12-16 06:22:30.562075216 +0000 /home/hatch/workspace/competitions-morrow/entries/night-shift/PLAN.md
+--- source files (contest window 2026-12-17 02:31 to 2026-12-24 02:29 CST) ---
+2026-12-17 05:46:53.222747065 +0800 src/nightcrew/__init__.py
+2026-12-17 05:47:38.755746543 +0800 src/nightcrew/agents.py
+2026-12-17 05:47:19.975746758 +0800 src/nightcrew/cli.py
+2026-12-17 05:47:38.747746543 +0800 src/nightcrew/core.py
+2026-12-17 05:46:53.232747064 +0800 src/nightcrew/model.py
+2026-12-17 05:47:32.247962808 +0800 tests/kill_smoke.py
+2026-12-17 05:47:20.320746754 +0800 tests/test_nightcrew.py
+build_done 2026-12-17 05:48:05 CST
