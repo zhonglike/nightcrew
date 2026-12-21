@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nightcrew — Morning Report, 2026-12-19 shift</title>
+<style>
+  body { font-family: -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+         max-width: 760px; margin: 2rem auto; padding: 0 1rem; line-height: 1.55;
+         color: #1a1a1a; background: #fff; }
+  h1 { font-size: 1.5rem; margin-bottom: .25rem; }
+  .sub { color: #555; margin-top: 0; }
+  table { border-collapse: collapse; margin: 1rem 0; }
+  td, th { border: 1px solid #ddd; padding: .35rem .7rem; text-align: left; }
+  code { background: #f4f4f4; padding: .1rem .3rem; border-radius: 3px; font-size: .92em; }
+  .note { background: #fff8e6; border: 1px solid #e8d9a0; padding: .8rem 1rem; border-radius: 6px; }
+  footer { color: #666; font-size: .9rem; margin-top: 2rem; }
+</style>
+</head>
+<body>
+<h1>🌙 Nightcrew — Morning Report</h1>
+<p class="sub">Shift <code>shift-20261219-060205</code> · written by the auditor agent at shift end</p>
+
+<table>
+  <tr><th>Started</th><td>2026-12-19 06:02:05 CST (+0800)</td></tr>
+  <tr><th>Stopped</th><td>2026-12-19 16:51:34 CST — duration elapsed (Omega session succeeded, exit code 0)</td></tr>
+  <tr><th>Active running time</th><td>21,600.14 s (6.00 h), accumulated across restarts; downtime not counted</td></tr>
+  <tr><th>Model</th><td>mock-deterministic (zero paid API)</td></tr>
+  <tr><th>Tokens spent</th><td>21 of 200,000 hard cap</td></tr>
+  <tr><th>Cycles / heartbeats</th><td>387 / 386</td></tr>
+  <tr><th>Tasks</th><td>4 done, 3 left for a human, 0 failed, 7 total</td></tr>
+</table>
+
+<h2>Done (with evidence)</h2>
+<ul>
+  <li><code>broken_link-029bd94cf719</code> README.md: rewrote link guide.md -&gt; docs/guide.md (verified)</li>
+  <li><code>trailing_ws-d67246b486ee</code> README.md: stripped trailing whitespace (verified, words unchanged)</li>
+  <li><code>trailing_ws-02a045e07372</code> app.py: stripped trailing whitespace (verified, words unchanged)</li>
+  <li><code>trailing_ws-bc85ed8f3cb7</code> docs/notes.md: stripped trailing whitespace (verified, words unchanged)</li>
+</ul>
+
+<h2>Left for a human</h2>
+<ul>
+  <li><code>todo_scan-3d3f69fe076f</code> app.py: TODOs need a human decision — “# TODO: add error handling”</li>
+  <li><code>todo_scan-c38ce92d7aa7</code> docs/guide.md: TODOs need a human decision</li>
+  <li><code>missing_doc-b889cde2ce3d</code> LICENSE: LICENSE missing; license/readme choice is the owner's</li>
+</ul>
+
+<h2>Failed / rolled back</h2>
+<ul><li>(none)</li></ul>
+
+<div class="note">
+<strong>Disclosure:</strong> this was not six continuous wall-clock hours.
+The host restarted the process 31 times during the run (31
+<code>resumed</code> lines in the dual logs; inter-log gaps sum to
+17,663 s, wall-clock span 38,970 s). Active time above counts only
+time the process was actually running. Every restart resumed from
+the atomic checkpoint and re-executed nothing — each of the 7 task
+ids ran exactly once.
+</div>
+
+<footer>
+Checkpoint + dual logs are the audit trail; completed task ids were
+persisted before each next task, so a pull-the-plug restart redoes
+nothing. Full evidence: <code>shift.log</code> / <code>shift.log.bak</code>
+(842 lines each, byte-identical), <code>checkpoint.json</code>,
+<code>omega-run.log</code> in the same folder.
+Repo: https://github.com/zhonglike/nightcrew
+</footer>
+</body>
+</html>
