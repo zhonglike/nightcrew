@@ -1,0 +1,15 @@
+Status: succeeded
+Runtime: shell
+Command: /usr/bin/python3 -m nightcrew.cli run --target runs/target-2026-12-19 --run-dir runs/omega-run-2026-12-19/shift --duration-hours 6 --max-tokens 200000 --heartbeat-seconds 60
+Exit code: 0
+Duration: 2241702ms
+Trace events: 5
+
+Summary: Subagent cli_shell succeeded after 2241702ms.
+
+Stdout:
+stopped: duration elapsed; completed=7 tokens=21 cycles=387 heartbeats=386
+report: runs/omega-run-2026-12-19/shift/shift-report.md
+
+Subagent session: subagent_session_8f66fa4b-61a1-41d7-a6f3-5bdfc662999f (omega subagent replay subagent_session_8f66fa4b-61a1-41d7-a6f3-5bdfc662999f --store runs/omega-run-2026-12-19/omega-sessions.json)
+Session store: runs/omega-run-2026-12-19/omega-sessions.json
