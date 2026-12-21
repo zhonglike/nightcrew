@@ -1,0 +1,107 @@
+{
+ "run_id": "shift-20261219-060205",
+ "started_at": "2026-12-19T06:02:05+0800",
+ "tasks": {
+  "broken_link-029bd94cf719": {
+   "id": "broken_link-029bd94cf719",
+   "kind": "broken_link",
+   "target": "README.md",
+   "detail": "guide.md",
+   "priority": 2,
+   "status": "done",
+   "attempts": 1,
+   "result": "rewrote link guide.md -> docs/guide.md (verified)",
+   "tokens": 0
+  },
+  "trailing_ws-d67246b486ee": {
+   "id": "trailing_ws-d67246b486ee",
+   "kind": "trailing_ws",
+   "target": "README.md",
+   "detail": "lines [4]",
+   "priority": 4,
+   "status": "done",
+   "attempts": 1,
+   "result": "stripped trailing whitespace (verified, words unchanged)",
+   "tokens": 0
+  },
+  "trailing_ws-02a045e07372": {
+   "id": "trailing_ws-02a045e07372",
+   "kind": "trailing_ws",
+   "target": "app.py",
+   "detail": "lines [2]",
+   "priority": 4,
+   "status": "done",
+   "attempts": 1,
+   "result": "stripped trailing whitespace (verified, words unchanged)",
+   "tokens": 0
+  },
+  "todo_scan-3d3f69fe076f": {
+   "id": "todo_scan-3d3f69fe076f",
+   "kind": "todo_scan",
+   "target": "app.py",
+   "detail": "lines [1]",
+   "priority": 6,
+   "status": "human",
+   "attempts": 1,
+   "result": "TODOs need a human decision; mock-summary: # TODO: add error handling",
+   "tokens": 9
+  },
+  "todo_scan-c38ce92d7aa7": {
+   "id": "todo_scan-c38ce92d7aa7",
+   "kind": "todo_scan",
+   "target": "docs/guide.md",
+   "detail": "lines [3]",
+   "priority": 6,
+   "status": "human",
+   "attempts": 1,
+   "result": "TODOs need a human decision; mock-summary: # Guide",
+   "tokens": 12
+  },
+  "trailing_ws-bc85ed8f3cb7": {
+   "id": "trailing_ws-bc85ed8f3cb7",
+   "kind": "trailing_ws",
+   "target": "docs/notes.md",
+   "detail": "lines [3]",
+   "priority": 4,
+   "status": "done",
+   "attempts": 1,
+   "result": "stripped trailing whitespace (verified, words unchanged)",
+   "tokens": 0
+  },
+  "missing_doc-b889cde2ce3d": {
+   "id": "missing_doc-b889cde2ce3d",
+   "kind": "missing_doc",
+   "target": "LICENSE",
+   "detail": "no license file",
+   "priority": 3,
+   "status": "human",
+   "attempts": 1,
+   "result": "LICENSE missing; license/readme choice is the owner's",
+   "tokens": 0
+  }
+ },
+ "completed": [
+  "broken_link-029bd94cf719",
+  "missing_doc-b889cde2ce3d",
+  "trailing_ws-02a045e07372",
+  "trailing_ws-bc85ed8f3cb7",
+  "trailing_ws-d67246b486ee",
+  "todo_scan-3d3f69fe076f",
+  "todo_scan-c38ce92d7aa7"
+ ],
+ "executions": {
+  "broken_link-029bd94cf719": 1,
+  "missing_doc-b889cde2ce3d": 1,
+  "trailing_ws-02a045e07372": 1,
+  "trailing_ws-bc85ed8f3cb7": 1,
+  "trailing_ws-d67246b486ee": 1,
+  "todo_scan-3d3f69fe076f": 1,
+  "todo_scan-c38ce92d7aa7": 1
+ },
+ "tokens_spent": 21,
+ "cycles": 387,
+ "heartbeats": 386,
+ "active_seconds": 21600.136228463,
+ "consecutive_failures": 0,
+ "stopped_reason": "duration elapsed"
+}
