@@ -1,0 +1,842 @@
+000001 2026-12-19T06:02:05+0800 [captain] new shift shift-20261219-060205 started
+000002 2026-12-19T06:02:05+0800 [triage] cycle 1: scan added 7 new tasks, 7 pending
+000003 2026-12-19T06:02:05+0800 [fixer] broken_link-029bd94cf719 -> done: rewrote link guide.md -> docs/guide.md (verified) (tokens 0/200000)
+000004 2026-12-19T06:02:05+0800 [fixer] missing_doc-b889cde2ce3d -> human: LICENSE missing; license/readme choice is the owner's (tokens 0/200000)
+000005 2026-12-19T06:02:05+0800 [fixer] trailing_ws-02a045e07372 -> done: stripped trailing whitespace (verified, words unchanged) (tokens 0/200000)
+000006 2026-12-19T06:02:05+0800 [fixer] trailing_ws-bc85ed8f3cb7 -> done: stripped trailing whitespace (verified, words unchanged) (tokens 0/200000)
+000007 2026-12-19T06:02:05+0800 [fixer] trailing_ws-d67246b486ee -> done: stripped trailing whitespace (verified, words unchanged) (tokens 0/200000)
+000008 2026-12-19T06:02:05+0800 [fixer] todo_scan-3d3f69fe076f -> human: TODOs need a human decision; mock-summary: # TODO: add error handling (tokens 9/200000)
+000009 2026-12-19T06:02:05+0800 [fixer] todo_scan-c38ce92d7aa7 -> human: TODOs need a human decision; mock-summary: # Guide (tokens 21/200000)
+000010 2026-12-19T06:02:05+0800 [captain] heartbeat 1: unattended, 7 done, tokens 21/200000
+000011 2026-12-19T06:03:05+0800 [triage] cycle 2: scan added 0 new tasks, 0 pending
+000012 2026-12-19T06:03:05+0800 [captain] heartbeat 2: unattended, 7 done, tokens 21/200000
+000013 2026-12-19T06:04:05+0800 [triage] cycle 3: scan added 0 new tasks, 0 pending
+000014 2026-12-19T06:04:05+0800 [captain] heartbeat 3: unattended, 7 done, tokens 21/200000
+000015 2026-12-19T06:05:05+0800 [triage] cycle 4: scan added 0 new tasks, 0 pending
+000016 2026-12-19T06:05:05+0800 [captain] heartbeat 4: unattended, 7 done, tokens 21/200000
+000017 2026-12-19T06:13:21+0800 [captain] resumed run shift-20261219-060205: 7 tasks already completed, 21 tokens spent
+000018 2026-12-19T06:13:21+0800 [triage] cycle 5: scan added 0 new tasks, 0 pending
+000019 2026-12-19T06:13:21+0800 [captain] heartbeat 5: unattended, 7 done, tokens 21/200000
+000020 2026-12-19T06:14:21+0800 [triage] cycle 6: scan added 0 new tasks, 0 pending
+000021 2026-12-19T06:14:21+0800 [captain] heartbeat 6: unattended, 7 done, tokens 21/200000
+000022 2026-12-19T06:15:21+0800 [triage] cycle 7: scan added 0 new tasks, 0 pending
+000023 2026-12-19T06:15:21+0800 [captain] heartbeat 7: unattended, 7 done, tokens 21/200000
+000024 2026-12-19T06:16:22+0800 [triage] cycle 8: scan added 0 new tasks, 0 pending
+000025 2026-12-19T06:16:22+0800 [captain] heartbeat 8: unattended, 7 done, tokens 21/200000
+000026 2026-12-19T06:43:04+0800 [captain] resumed run shift-20261219-060205: 7 tasks already completed, 21 tokens spent
+000027 2026-12-19T06:43:04+0800 [triage] cycle 9: scan added 0 new tasks, 0 pending
+000028 2026-12-19T06:43:04+0800 [captain] heartbeat 9: unattended, 7 done, tokens 21/200000
+000029 2026-12-19T06:44:04+0800 [triage] cycle 10: scan added 0 new tasks, 0 pending
+000030 2026-12-19T06:44:04+0800 [captain] heartbeat 10: unattended, 7 done, tokens 21/200000
+000031 2026-12-19T06:45:04+0800 [triage] cycle 11: scan added 0 new tasks, 0 pending
+000032 2026-12-19T06:45:04+0800 [captain] heartbeat 11: unattended, 7 done, tokens 21/200000
+000033 2026-12-19T06:46:04+0800 [triage] cycle 12: scan added 0 new tasks, 0 pending
+000034 2026-12-19T06:46:04+0800 [captain] heartbeat 12: unattended, 7 done, tokens 21/200000
+000035 2026-12-19T06:47:04+0800 [triage] cycle 13: scan added 0 new tasks, 0 pending
+000036 2026-12-19T06:47:04+0800 [captain] heartbeat 13: unattended, 7 done, tokens 21/200000
+000037 2026-12-19T06:48:04+0800 [triage] cycle 14: scan added 0 new tasks, 0 pending
+000038 2026-12-19T06:48:04+0800 [captain] heartbeat 14: unattended, 7 done, tokens 21/200000
+000039 2026-12-19T07:13:36+0800 [captain] resumed run shift-20261219-060205: 7 tasks already completed, 21 tokens spent
+000040 2026-12-19T07:13:36+0800 [triage] cycle 15: scan added 0 new tasks, 0 pending
+000041 2026-12-19T07:13:37+0800 [captain] heartbeat 15: unattended, 7 done, tokens 21/200000
+000042 2026-12-19T07:14:37+0800 [triage] cycle 16: scan added 0 new tasks, 0 pending
+000043 2026-12-19T07:14:37+0800 [captain] heartbeat 16: unattended, 7 done, tokens 21/200000
+000044 2026-12-19T07:15:37+0800 [triage] cycle 17: scan added 0 new tasks, 0 pending
+000045 2026-12-19T07:15:37+0800 [captain] heartbeat 17: unattended, 7 done, tokens 21/200000
+000046 2026-12-19T07:16:37+0800 [triage] cycle 18: scan added 0 new tasks, 0 pending
+000047 2026-12-19T07:16:37+0800 [captain] heartbeat 18: unattended, 7 done, tokens 21/200000
+000048 2026-12-19T07:17:37+0800 [triage] cycle 19: scan added 0 new tasks, 0 pending
+000049 2026-12-19T07:17:37+0800 [captain] heartbeat 19: unattended, 7 done, tokens 21/200000
+000050 2026-12-19T07:18:37+0800 [triage] cycle 20: scan added 0 new tasks, 0 pending
+000051 2026-12-19T07:18:37+0800 [captain] heartbeat 20: unattended, 7 done, tokens 21/200000
+000052 2026-12-19T07:19:37+0800 [triage] cycle 21: scan added 0 new tasks, 0 pending
+000053 2026-12-19T07:19:37+0800 [captain] heartbeat 21: unattended, 7 done, tokens 21/200000
+000054 2026-12-19T07:20:37+0800 [triage] cycle 22: scan added 0 new tasks, 0 pending
+000055 2026-12-19T07:20:37+0800 [captain] heartbeat 22: unattended, 7 done, tokens 21/200000
+000056 2026-12-19T07:21:37+0800 [triage] cycle 23: scan added 0 new tasks, 0 pending
+000057 2026-12-19T07:21:37+0800 [captain] heartbeat 23: unattended, 7 done, tokens 21/200000
+000058 2026-12-19T07:22:38+0800 [triage] cycle 24: scan added 0 new tasks, 0 pending
+000059 2026-12-19T07:22:38+0800 [captain] heartbeat 24: unattended, 7 done, tokens 21/200000
+000060 2026-12-19T07:23:38+0800 [triage] cycle 25: scan added 0 new tasks, 0 pending
+000061 2026-12-19T07:23:38+0800 [captain] heartbeat 25: unattended, 7 done, tokens 21/200000
+000062 2026-12-19T07:24:38+0800 [triage] cycle 26: scan added 0 new tasks, 0 pending
+000063 2026-12-19T07:24:38+0800 [captain] heartbeat 26: unattended, 7 done, tokens 21/200000
+000064 2026-12-19T07:25:38+0800 [triage] cycle 27: scan added 0 new tasks, 0 pending
+000065 2026-12-19T07:25:38+0800 [captain] heartbeat 27: unattended, 7 done, tokens 21/200000
+000066 2026-12-19T07:33:58+0800 [captain] resumed run shift-20261219-060205: 7 tasks already completed, 21 tokens spent
+000067 2026-12-19T07:33:58+0800 [triage] cycle 28: scan added 0 new tasks, 0 pending
+000068 2026-12-19T07:33:58+0800 [captain] heartbeat 28: unattended, 7 done, tokens 21/200000
+000069 2026-12-19T07:34:59+0800 [triage] cycle 29: scan added 0 new tasks, 0 pending
+000070 2026-12-19T07:34:59+0800 [captain] heartbeat 29: unattended, 7 done, tokens 21/200000
+000071 2026-12-19T07:35:59+0800 [triage] cycle 30: scan added 0 new tasks, 0 pending
+000072 2026-12-19T07:35:59+0800 [captain] heartbeat 30: unattended, 7 done, tokens 21/200000
+000073 2026-12-19T07:36:59+0800 [triage] cycle 31: scan added 0 new tasks, 0 pending
+000074 2026-12-19T07:36:59+0800 [captain] heartbeat 31: unattended, 7 done, tokens 21/200000
+000075 2026-12-19T07:44:14+0800 [captain] resumed run shift-20261219-060205: 7 tasks already completed, 21 tokens spent
+000076 2026-12-19T07:44:14+0800 [captain] active time seeded from 31 heartbeats: 1860s
+000077 2026-12-19T07:44:14+0800 [captain] duration budget 21600s, already active 1860s, remaining 19740s
+000078 2026-12-19T07:44:14+0800 [triage] cycle 32: scan added 0 new tasks, 0 pending
+000079 2026-12-19T07:44:14+0800 [captain] heartbeat 32: unattended, 7 done, tokens 21/200000
+000080 2026-12-19T07:45:14+0800 [triage] cycle 33: scan added 0 new tasks, 0 pending
+000081 2026-12-19T07:45:14+0800 [captain] heartbeat 33: unattended, 7 done, tokens 21/200000
+000082 2026-12-19T07:46:14+0800 [triage] cycle 34: scan added 0 new tasks, 0 pending
+000083 2026-12-19T07:46:14+0800 [captain] heartbeat 34: unattended, 7 done, tokens 21/200000
+000084 2026-12-19T07:47:15+0800 [triage] cycle 35: scan added 0 new tasks, 0 pending
+000085 2026-12-19T07:47:15+0800 [captain] heartbeat 35: unattended, 7 done, tokens 21/200000
+000086 2026-12-19T07:54:32+0800 [captain] resumed run shift-20261219-060205: 7 tasks already completed, 21 tokens spent
+000087 2026-12-19T07:54:32+0800 [captain] duration budget 21600s, already active 2040s, remaining 19560s
+000088 2026-12-19T07:54:32+0800 [triage] cycle 36: scan added 0 new tasks, 0 pending
+000089 2026-12-19T07:54:32+0800 [captain] heartbeat 36: unattended, 7 done, tokens 21/200000
+000090 2026-12-19T07:55:33+0800 [triage] cycle 37: scan added 0 new tasks, 0 pending
+000091 2026-12-19T07:55:33+0800 [captain] heartbeat 37: unattended, 7 done, tokens 21/200000
+000092 2026-12-19T07:56:33+0800 [triage] cycle 38: scan added 0 new tasks, 0 pending
+000093 2026-12-19T07:56:33+0800 [captain] heartbeat 38: unattended, 7 done, tokens 21/200000
+000094 2026-12-19T07:57:33+0800 [triage] cycle 39: scan added 0 new tasks, 0 pending
+000095 2026-12-19T07:57:33+0800 [captain] heartbeat 39: unattended, 7 done, tokens 21/200000
+000096 2026-12-19T08:04:03+0800 [captain] resumed run shift-20261219-060205: 7 tasks already completed, 21 tokens spent
+000097 2026-12-19T08:04:03+0800 [captain] duration budget 21600s, already active 2221s, remaining 19379s
+000098 2026-12-19T08:04:03+0800 [triage] cycle 40: scan added 0 new tasks, 0 pending
+000099 2026-12-19T08:04:03+0800 [captain] heartbeat 40: unattended, 7 done, tokens 21/200000
+000100 2026-12-19T08:05:03+0800 [triage] cycle 41: scan added 0 new tasks, 0 pending
+000101 2026-12-19T08:05:03+0800 [captain] heartbeat 41: unattended, 7 done, tokens 21/200000
+000102 2026-12-19T08:06:04+0800 [triage] cycle 42: scan added 0 new tasks, 0 pending
+000103 2026-12-19T08:06:04+0800 [captain] heartbeat 42: unattended, 7 done, tokens 21/200000
+000104 2026-12-19T08:14:35+0800 [captain] resumed run shift-20261219-060205: 7 tasks already completed, 21 tokens spent
+000105 2026-12-19T08:14:35+0800 [captain] duration budget 21600s, already active 2341s, remaining 19259s
+000106 2026-12-19T08:14:35+0800 [triage] cycle 43: scan added 0 new tasks, 0 pending
+000107 2026-12-19T08:14:35+0800 [captain] heartbeat 43: unattended, 7 done, tokens 21/200000
+000108 2026-12-19T08:15:35+0800 [triage] cycle 44: scan added 0 new tasks, 0 pending
+000109 2026-12-19T08:15:35+0800 [captain] heartbeat 44: unattended, 7 done, tokens 21/200000
+000110 2026-12-19T08:16:35+0800 [triage] cycle 45: scan added 0 new tasks, 0 pending
+000111 2026-12-19T08:16:35+0800 [captain] heartbeat 45: unattended, 7 done, tokens 21/200000
+000112 2026-12-19T08:17:36+0800 [triage] cycle 46: scan added 0 new tasks, 0 pending
+000113 2026-12-19T08:17:36+0800 [captain] heartbeat 46: unattended, 7 done, tokens 21/200000
+000114 2026-12-19T08:23:56+0800 [captain] resumed run shift-20261219-060205: 7 tasks already completed, 21 tokens spent
+000115 2026-12-19T08:23:56+0800 [captain] duration budget 21600s, already active 2522s, remaining 19078s
+000116 2026-12-19T08:23:56+0800 [triage] cycle 47: scan added 0 new tasks, 0 pending
+000117 2026-12-19T08:23:56+0800 [captain] heartbeat 47: unattended, 7 done, tokens 21/200000
+000118 2026-12-19T08:24:56+0800 [triage] cycle 48: scan added 0 new tasks, 0 pending
+000119 2026-12-19T08:24:56+0800 [captain] heartbeat 48: unattended, 7 done, tokens 21/200000
+000120 2026-12-19T08:25:56+0800 [triage] cycle 49: scan added 0 new tasks, 0 pending
+000121 2026-12-19T08:25:56+0800 [captain] heartbeat 49: unattended, 7 done, tokens 21/200000
+000122 2026-12-19T08:26:56+0800 [triage] cycle 50: scan added 0 new tasks, 0 pending
+000123 2026-12-19T08:26:56+0800 [captain] heartbeat 50: unattended, 7 done, tokens 21/200000
+000124 2026-12-19T08:34:25+0800 [captain] resumed run shift-20261219-060205: 7 tasks already completed, 21 tokens spent
+000125 2026-12-19T08:34:25+0800 [captain] duration budget 21600s, already active 2702s, remaining 18898s
+000126 2026-12-19T08:34:25+0800 [triage] cycle 51: scan added 0 new tasks, 0 pending
+000127 2026-12-19T08:34:25+0800 [captain] heartbeat 51: unattended, 7 done, tokens 21/200000
+000128 2026-12-19T08:35:25+0800 [triage] cycle 52: scan added 0 new tasks, 0 pending
+000129 2026-12-19T08:35:25+0800 [captain] heartbeat 52: unattended, 7 done, tokens 21/200000
+000130 2026-12-19T08:36:25+0800 [triage] cycle 53: scan added 0 new tasks, 0 pending
+000131 2026-12-19T08:36:26+0800 [captain] heartbeat 53: unattended, 7 done, tokens 21/200000
+000132 2026-12-19T08:43:44+0800 [captain] resumed run shift-20261219-060205: 7 tasks already completed, 21 tokens spent
+000133 2026-12-19T08:43:44+0800 [captain] duration budget 21600s, already active 2822s, remaining 18778s
+000134 2026-12-19T08:43:44+0800 [triage] cycle 54: scan added 0 new tasks, 0 pending
+000135 2026-12-19T08:43:44+0800 [captain] heartbeat 54: unattended, 7 done, tokens 21/200000
+000136 2026-12-19T08:44:44+0800 [triage] cycle 55: scan added 0 new tasks, 0 pending
+000137 2026-12-19T08:44:44+0800 [captain] heartbeat 55: unattended, 7 done, tokens 21/200000
+000138 2026-12-19T08:53:32+0800 [captain] resumed run shift-20261219-060205: 7 tasks already completed, 21 tokens spent
+000139 2026-12-19T08:53:32+0800 [captain] duration budget 21600s, already active 2883s, remaining 18717s
+000140 2026-12-19T08:53:32+0800 [triage] cycle 56: scan added 0 new tasks, 0 pending
+000141 2026-12-19T08:53:32+0800 [captain] heartbeat 56: unattended, 7 done, tokens 21/200000
+000142 2026-12-19T08:54:32+0800 [triage] cycle 57: scan added 0 new tasks, 0 pending
+000143 2026-12-19T08:54:32+0800 [captain] heartbeat 57: unattended, 7 done, tokens 21/200000
+000144 2026-12-19T09:03:42+0800 [captain] resumed run shift-20261219-060205: 7 tasks already completed, 21 tokens spent
+000145 2026-12-19T09:03:42+0800 [captain] duration budget 21600s, already active 2943s, remaining 18657s
+000146 2026-12-19T09:03:42+0800 [triage] cycle 58: scan added 0 new tasks, 0 pending
+000147 2026-12-19T09:03:42+0800 [captain] heartbeat 58: unattended, 7 done, tokens 21/200000
+000148 2026-12-19T09:04:42+0800 [triage] cycle 59: scan added 0 new tasks, 0 pending
+000149 2026-12-19T09:04:42+0800 [captain] heartbeat 59: unattended, 7 done, tokens 21/200000
+000150 2026-12-19T09:13:31+0800 [captain] resumed run shift-20261219-060205: 7 tasks already completed, 21 tokens spent
+000151 2026-12-19T09:13:31+0800 [captain] duration budget 21600s, already active 3003s, remaining 18597s
+000152 2026-12-19T09:13:31+0800 [triage] cycle 60: scan added 0 new tasks, 0 pending
+000153 2026-12-19T09:13:31+0800 [captain] heartbeat 60: unattended, 7 done, tokens 21/200000
+000154 2026-12-19T09:14:31+0800 [triage] cycle 61: scan added 0 new tasks, 0 pending
+000155 2026-12-19T09:14:31+0800 [captain] heartbeat 61: unattended, 7 done, tokens 21/200000
+000156 2026-12-19T09:23:37+0800 [captain] resumed run shift-20261219-060205: 7 tasks already completed, 21 tokens spent
+000157 2026-12-19T09:23:37+0800 [captain] duration budget 21600s, already active 3064s, remaining 18536s
+000158 2026-12-19T09:23:37+0800 [triage] cycle 62: scan added 0 new tasks, 0 pending
+000159 2026-12-19T09:23:37+0800 [captain] heartbeat 62: unattended, 7 done, tokens 21/200000
+000160 2026-12-19T09:24:37+0800 [triage] cycle 63: scan added 0 new tasks, 0 pending
+000161 2026-12-19T09:24:37+0800 [captain] heartbeat 63: unattended, 7 done, tokens 21/200000
+000162 2026-12-19T09:33:31+0800 [captain] resumed run shift-20261219-060205: 7 tasks already completed, 21 tokens spent
+000163 2026-12-19T09:33:31+0800 [captain] duration budget 21600s, already active 3124s, remaining 18476s
+000164 2026-12-19T09:33:31+0800 [triage] cycle 64: scan added 0 new tasks, 0 pending
+000165 2026-12-19T09:33:31+0800 [captain] heartbeat 64: unattended, 7 done, tokens 21/200000
+000166 2026-12-19T09:34:31+0800 [triage] cycle 65: scan added 0 new tasks, 0 pending
+000167 2026-12-19T09:34:31+0800 [captain] heartbeat 65: unattended, 7 done, tokens 21/200000
+000168 2026-12-19T09:37:37+0800 [captain] resumed run shift-20261219-060205: 7 tasks already completed, 21 tokens spent
+000169 2026-12-19T09:37:37+0800 [captain] duration budget 21600s, already active 3184s, remaining 18416s
+000170 2026-12-19T09:37:37+0800 [triage] cycle 66: scan added 0 new tasks, 0 pending
+000171 2026-12-19T09:37:37+0800 [captain] heartbeat 66: unattended, 7 done, tokens 21/200000
+000172 2026-12-19T09:38:37+0800 [triage] cycle 67: scan added 0 new tasks, 0 pending
+000173 2026-12-19T09:38:37+0800 [captain] heartbeat 67: unattended, 7 done, tokens 21/200000
+000174 2026-12-19T09:39:37+0800 [triage] cycle 68: scan added 0 new tasks, 0 pending
+000175 2026-12-19T09:39:37+0800 [captain] heartbeat 68: unattended, 7 done, tokens 21/200000
+000176 2026-12-19T09:40:37+0800 [triage] cycle 69: scan added 0 new tasks, 0 pending
+000177 2026-12-19T09:40:37+0800 [captain] heartbeat 69: unattended, 7 done, tokens 21/200000
+000178 2026-12-19T09:41:37+0800 [triage] cycle 70: scan added 0 new tasks, 0 pending
+000179 2026-12-19T09:41:37+0800 [captain] heartbeat 70: unattended, 7 done, tokens 21/200000
+000180 2026-12-19T09:42:37+0800 [triage] cycle 71: scan added 0 new tasks, 0 pending
+000181 2026-12-19T09:42:37+0800 [captain] heartbeat 71: unattended, 7 done, tokens 21/200000
+000182 2026-12-19T09:43:38+0800 [triage] cycle 72: scan added 0 new tasks, 0 pending
+000183 2026-12-19T09:43:38+0800 [captain] heartbeat 72: unattended, 7 done, tokens 21/200000
+000184 2026-12-19T09:53:45+0800 [captain] resumed run shift-20261219-060205: 7 tasks already completed, 21 tokens spent
+000185 2026-12-19T09:53:45+0800 [captain] duration budget 21600s, already active 3545s, remaining 18055s
+000186 2026-12-19T09:53:45+0800 [triage] cycle 73: scan added 0 new tasks, 0 pending
+000187 2026-12-19T09:53:45+0800 [captain] heartbeat 73: unattended, 7 done, tokens 21/200000
+000188 2026-12-19T09:54:45+0800 [triage] cycle 74: scan added 0 new tasks, 0 pending
+000189 2026-12-19T09:54:45+0800 [captain] heartbeat 74: unattended, 7 done, tokens 21/200000
+000190 2026-12-19T09:55:46+0800 [triage] cycle 75: scan added 0 new tasks, 0 pending
+000191 2026-12-19T09:55:46+0800 [captain] heartbeat 75: unattended, 7 done, tokens 21/200000
+000192 2026-12-19T09:56:46+0800 [triage] cycle 76: scan added 0 new tasks, 0 pending
+000193 2026-12-19T09:56:46+0800 [captain] heartbeat 76: unattended, 7 done, tokens 21/200000
+000194 2026-12-19T09:57:46+0800 [triage] cycle 77: scan added 0 new tasks, 0 pending
+000195 2026-12-19T09:57:46+0800 [captain] heartbeat 77: unattended, 7 done, tokens 21/200000
+000196 2026-12-19T09:58:46+0800 [triage] cycle 78: scan added 0 new tasks, 0 pending
+000197 2026-12-19T09:58:46+0800 [captain] heartbeat 78: unattended, 7 done, tokens 21/200000
+000198 2026-12-19T09:59:46+0800 [triage] cycle 79: scan added 0 new tasks, 0 pending
+000199 2026-12-19T09:59:46+0800 [captain] heartbeat 79: unattended, 7 done, tokens 21/200000
+000200 2026-12-19T10:00:46+0800 [triage] cycle 80: scan added 0 new tasks, 0 pending
+000201 2026-12-19T10:00:46+0800 [captain] heartbeat 80: unattended, 7 done, tokens 21/200000
+000202 2026-12-19T10:01:46+0800 [triage] cycle 81: scan added 0 new tasks, 0 pending
+000203 2026-12-19T10:01:47+0800 [captain] heartbeat 81: unattended, 7 done, tokens 21/200000
+000204 2026-12-19T10:02:47+0800 [triage] cycle 82: scan added 0 new tasks, 0 pending
+000205 2026-12-19T10:02:47+0800 [captain] heartbeat 82: unattended, 7 done, tokens 21/200000
+000206 2026-12-19T10:03:47+0800 [triage] cycle 83: scan added 0 new tasks, 0 pending
+000207 2026-12-19T10:03:47+0800 [captain] heartbeat 83: unattended, 7 done, tokens 21/200000
+000208 2026-12-19T10:13:43+0800 [captain] resumed run shift-20261219-060205: 7 tasks already completed, 21 tokens spent
+000209 2026-12-19T10:13:43+0800 [captain] duration budget 21600s, already active 4147s, remaining 17453s
+000210 2026-12-19T10:13:44+0800 [triage] cycle 84: scan added 0 new tasks, 0 pending
+000211 2026-12-19T10:13:44+0800 [captain] heartbeat 84: unattended, 7 done, tokens 21/200000
+000212 2026-12-19T10:14:44+0800 [triage] cycle 85: scan added 0 new tasks, 0 pending
+000213 2026-12-19T10:14:44+0800 [captain] heartbeat 85: unattended, 7 done, tokens 21/200000
+000214 2026-12-19T10:15:44+0800 [triage] cycle 86: scan added 0 new tasks, 0 pending
+000215 2026-12-19T10:15:44+0800 [captain] heartbeat 86: unattended, 7 done, tokens 21/200000
+000216 2026-12-19T10:16:44+0800 [triage] cycle 87: scan added 0 new tasks, 0 pending
+000217 2026-12-19T10:16:44+0800 [captain] heartbeat 87: unattended, 7 done, tokens 21/200000
+000218 2026-12-19T10:17:44+0800 [triage] cycle 88: scan added 0 new tasks, 0 pending
+000219 2026-12-19T10:17:44+0800 [captain] heartbeat 88: unattended, 7 done, tokens 21/200000
+000220 2026-12-19T10:18:44+0800 [triage] cycle 89: scan added 0 new tasks, 0 pending
+000221 2026-12-19T10:18:44+0800 [captain] heartbeat 89: unattended, 7 done, tokens 21/200000
+000222 2026-12-19T10:19:44+0800 [triage] cycle 90: scan added 0 new tasks, 0 pending
+000223 2026-12-19T10:19:44+0800 [captain] heartbeat 90: unattended, 7 done, tokens 21/200000
+000224 2026-12-19T10:20:45+0800 [triage] cycle 91: scan added 0 new tasks, 0 pending
+000225 2026-12-19T10:20:45+0800 [captain] heartbeat 91: unattended, 7 done, tokens 21/200000
+000226 2026-12-19T10:21:45+0800 [triage] cycle 92: scan added 0 new tasks, 0 pending
+000227 2026-12-19T10:21:45+0800 [captain] heartbeat 92: unattended, 7 done, tokens 21/200000
+000228 2026-12-19T10:22:45+0800 [triage] cycle 93: scan added 0 new tasks, 0 pending
+000229 2026-12-19T10:22:45+0800 [captain] heartbeat 93: unattended, 7 done, tokens 21/200000
+000230 2026-12-19T10:23:45+0800 [triage] cycle 94: scan added 0 new tasks, 0 pending
+000231 2026-12-19T10:23:45+0800 [captain] heartbeat 94: unattended, 7 done, tokens 21/200000
+000232 2026-12-19T10:33:45+0800 [captain] resumed run shift-20261219-060205: 7 tasks already completed, 21 tokens spent
+000233 2026-12-19T10:33:45+0800 [captain] duration budget 21600s, already active 4748s, remaining 16852s
+000234 2026-12-19T10:33:45+0800 [triage] cycle 95: scan added 0 new tasks, 0 pending
+000235 2026-12-19T10:33:45+0800 [captain] heartbeat 95: unattended, 7 done, tokens 21/200000
+000236 2026-12-19T10:34:45+0800 [triage] cycle 96: scan added 0 new tasks, 0 pending
+000237 2026-12-19T10:34:45+0800 [captain] heartbeat 96: unattended, 7 done, tokens 21/200000
+000238 2026-12-19T10:35:45+0800 [triage] cycle 97: scan added 0 new tasks, 0 pending
+000239 2026-12-19T10:35:45+0800 [captain] heartbeat 97: unattended, 7 done, tokens 21/200000
+000240 2026-12-19T10:36:45+0800 [triage] cycle 98: scan added 0 new tasks, 0 pending
+000241 2026-12-19T10:36:45+0800 [captain] heartbeat 98: unattended, 7 done, tokens 21/200000
+000242 2026-12-19T10:37:45+0800 [triage] cycle 99: scan added 0 new tasks, 0 pending
+000243 2026-12-19T10:37:45+0800 [captain] heartbeat 99: unattended, 7 done, tokens 21/200000
+000244 2026-12-19T10:38:45+0800 [triage] cycle 100: scan added 0 new tasks, 0 pending
+000245 2026-12-19T10:38:45+0800 [captain] heartbeat 100: unattended, 7 done, tokens 21/200000
+000246 2026-12-19T10:39:45+0800 [triage] cycle 101: scan added 0 new tasks, 0 pending
+000247 2026-12-19T10:39:45+0800 [captain] heartbeat 101: unattended, 7 done, tokens 21/200000
+000248 2026-12-19T10:40:46+0800 [triage] cycle 102: scan added 0 new tasks, 0 pending
+000249 2026-12-19T10:40:46+0800 [captain] heartbeat 102: unattended, 7 done, tokens 21/200000
+000250 2026-12-19T10:41:46+0800 [triage] cycle 103: scan added 0 new tasks, 0 pending
+000251 2026-12-19T10:41:46+0800 [captain] heartbeat 103: unattended, 7 done, tokens 21/200000
+000252 2026-12-19T10:42:46+0800 [triage] cycle 104: scan added 0 new tasks, 0 pending
+000253 2026-12-19T10:42:46+0800 [captain] heartbeat 104: unattended, 7 done, tokens 21/200000
+000254 2026-12-19T10:43:46+0800 [triage] cycle 105: scan added 0 new tasks, 0 pending
+000255 2026-12-19T10:43:46+0800 [captain] heartbeat 105: unattended, 7 done, tokens 21/200000
+000256 2026-12-19T10:44:46+0800 [triage] cycle 106: scan added 0 new tasks, 0 pending
+000257 2026-12-19T10:44:46+0800 [captain] heartbeat 106: unattended, 7 done, tokens 21/200000
+000258 2026-12-19T10:45:46+0800 [triage] cycle 107: scan added 0 new tasks, 0 pending
+000259 2026-12-19T10:45:46+0800 [captain] heartbeat 107: unattended, 7 done, tokens 21/200000
+000260 2026-12-19T10:46:46+0800 [triage] cycle 108: scan added 0 new tasks, 0 pending
+000261 2026-12-19T10:46:46+0800 [captain] heartbeat 108: unattended, 7 done, tokens 21/200000
+000262 2026-12-19T10:47:46+0800 [triage] cycle 109: scan added 0 new tasks, 0 pending
+000263 2026-12-19T10:47:46+0800 [captain] heartbeat 109: unattended, 7 done, tokens 21/200000
+000264 2026-12-19T10:48:47+0800 [triage] cycle 110: scan added 0 new tasks, 0 pending
+000265 2026-12-19T10:48:47+0800 [captain] heartbeat 110: unattended, 7 done, tokens 21/200000
+000266 2026-12-19T10:49:47+0800 [triage] cycle 111: scan added 0 new tasks, 0 pending
+000267 2026-12-19T10:49:47+0800 [captain] heartbeat 111: unattended, 7 done, tokens 21/200000
+000268 2026-12-19T10:50:47+0800 [triage] cycle 112: scan added 0 new tasks, 0 pending
+000269 2026-12-19T10:50:47+0800 [captain] heartbeat 112: unattended, 7 done, tokens 21/200000
+000270 2026-12-19T10:51:47+0800 [triage] cycle 113: scan added 0 new tasks, 0 pending
+000271 2026-12-19T10:51:47+0800 [captain] heartbeat 113: unattended, 7 done, tokens 21/200000
+000272 2026-12-19T10:52:47+0800 [triage] cycle 114: scan added 0 new tasks, 0 pending
+000273 2026-12-19T10:52:47+0800 [captain] heartbeat 114: unattended, 7 done, tokens 21/200000
+000274 2026-12-19T10:53:47+0800 [triage] cycle 115: scan added 0 new tasks, 0 pending
+000275 2026-12-19T10:53:47+0800 [captain] heartbeat 115: unattended, 7 done, tokens 21/200000
+000276 2026-12-19T10:54:47+0800 [triage] cycle 116: scan added 0 new tasks, 0 pending
+000277 2026-12-19T10:54:47+0800 [captain] heartbeat 116: unattended, 7 done, tokens 21/200000
+000278 2026-12-19T11:03:38+0800 [captain] resumed run shift-20261219-060205: 7 tasks already completed, 21 tokens spent
+000279 2026-12-19T11:03:39+0800 [captain] duration budget 21600s, already active 6011s, remaining 15589s
+000280 2026-12-19T11:03:39+0800 [triage] cycle 117: scan added 0 new tasks, 0 pending
+000281 2026-12-19T11:03:39+0800 [captain] heartbeat 117: unattended, 7 done, tokens 21/200000
+000282 2026-12-19T11:04:39+0800 [triage] cycle 118: scan added 0 new tasks, 0 pending
+000283 2026-12-19T11:04:39+0800 [captain] heartbeat 118: unattended, 7 done, tokens 21/200000
+000284 2026-12-19T11:05:39+0800 [triage] cycle 119: scan added 0 new tasks, 0 pending
+000285 2026-12-19T11:05:39+0800 [captain] heartbeat 119: unattended, 7 done, tokens 21/200000
+000286 2026-12-19T11:06:39+0800 [triage] cycle 120: scan added 0 new tasks, 0 pending
+000287 2026-12-19T11:06:39+0800 [captain] heartbeat 120: unattended, 7 done, tokens 21/200000
+000288 2026-12-19T11:07:39+0800 [triage] cycle 121: scan added 0 new tasks, 0 pending
+000289 2026-12-19T11:07:39+0800 [captain] heartbeat 121: unattended, 7 done, tokens 21/200000
+000290 2026-12-19T11:08:39+0800 [triage] cycle 122: scan added 0 new tasks, 0 pending
+000291 2026-12-19T11:08:39+0800 [captain] heartbeat 122: unattended, 7 done, tokens 21/200000
+000292 2026-12-19T11:09:39+0800 [triage] cycle 123: scan added 0 new tasks, 0 pending
+000293 2026-12-19T11:09:39+0800 [captain] heartbeat 123: unattended, 7 done, tokens 21/200000
+000294 2026-12-19T11:10:39+0800 [triage] cycle 124: scan added 0 new tasks, 0 pending
+000295 2026-12-19T11:10:40+0800 [captain] heartbeat 124: unattended, 7 done, tokens 21/200000
+000296 2026-12-19T11:11:40+0800 [triage] cycle 125: scan added 0 new tasks, 0 pending
+000297 2026-12-19T11:11:40+0800 [captain] heartbeat 125: unattended, 7 done, tokens 21/200000
+000298 2026-12-19T11:12:40+0800 [triage] cycle 126: scan added 0 new tasks, 0 pending
+000299 2026-12-19T11:12:40+0800 [captain] heartbeat 126: unattended, 7 done, tokens 21/200000
+000300 2026-12-19T11:13:40+0800 [triage] cycle 127: scan added 0 new tasks, 0 pending
+000301 2026-12-19T11:13:40+0800 [captain] heartbeat 127: unattended, 7 done, tokens 21/200000
+000302 2026-12-19T11:14:40+0800 [triage] cycle 128: scan added 0 new tasks, 0 pending
+000303 2026-12-19T11:14:40+0800 [captain] heartbeat 128: unattended, 7 done, tokens 21/200000
+000304 2026-12-19T11:15:40+0800 [triage] cycle 129: scan added 0 new tasks, 0 pending
+000305 2026-12-19T11:15:40+0800 [captain] heartbeat 129: unattended, 7 done, tokens 21/200000
+000306 2026-12-19T11:16:40+0800 [triage] cycle 130: scan added 0 new tasks, 0 pending
+000307 2026-12-19T11:16:40+0800 [captain] heartbeat 130: unattended, 7 done, tokens 21/200000
+000308 2026-12-19T11:17:40+0800 [triage] cycle 131: scan added 0 new tasks, 0 pending
+000309 2026-12-19T11:17:40+0800 [captain] heartbeat 131: unattended, 7 done, tokens 21/200000
+000310 2026-12-19T11:18:40+0800 [triage] cycle 132: scan added 0 new tasks, 0 pending
+000311 2026-12-19T11:18:40+0800 [captain] heartbeat 132: unattended, 7 done, tokens 21/200000
+000312 2026-12-19T11:19:40+0800 [triage] cycle 133: scan added 0 new tasks, 0 pending
+000313 2026-12-19T11:19:40+0800 [captain] heartbeat 133: unattended, 7 done, tokens 21/200000
+000314 2026-12-19T11:20:40+0800 [triage] cycle 134: scan added 0 new tasks, 0 pending
+000315 2026-12-19T11:20:40+0800 [captain] heartbeat 134: unattended, 7 done, tokens 21/200000
+000316 2026-12-19T11:21:41+0800 [triage] cycle 135: scan added 0 new tasks, 0 pending
+000317 2026-12-19T11:21:41+0800 [captain] heartbeat 135: unattended, 7 done, tokens 21/200000
+000318 2026-12-19T11:22:41+0800 [triage] cycle 136: scan added 0 new tasks, 0 pending
+000319 2026-12-19T11:22:41+0800 [captain] heartbeat 136: unattended, 7 done, tokens 21/200000
+000320 2026-12-19T11:23:41+0800 [triage] cycle 137: scan added 0 new tasks, 0 pending
+000321 2026-12-19T11:23:41+0800 [captain] heartbeat 137: unattended, 7 done, tokens 21/200000
+000322 2026-12-19T11:36:02+0800 [captain] resumed run shift-20261219-060205: 7 tasks already completed, 21 tokens spent
+000323 2026-12-19T11:36:02+0800 [captain] duration budget 21600s, already active 7213s, remaining 14387s
+000324 2026-12-19T11:36:02+0800 [triage] cycle 138: scan added 0 new tasks, 0 pending
+000325 2026-12-19T11:36:02+0800 [captain] heartbeat 138: unattended, 7 done, tokens 21/200000
+000326 2026-12-19T11:37:02+0800 [triage] cycle 139: scan added 0 new tasks, 0 pending
+000327 2026-12-19T11:37:02+0800 [captain] heartbeat 139: unattended, 7 done, tokens 21/200000
+000328 2026-12-19T11:38:02+0800 [triage] cycle 140: scan added 0 new tasks, 0 pending
+000329 2026-12-19T11:38:02+0800 [captain] heartbeat 140: unattended, 7 done, tokens 21/200000
+000330 2026-12-19T11:39:02+0800 [triage] cycle 141: scan added 0 new tasks, 0 pending
+000331 2026-12-19T11:39:03+0800 [captain] heartbeat 141: unattended, 7 done, tokens 21/200000
+000332 2026-12-19T11:40:03+0800 [triage] cycle 142: scan added 0 new tasks, 0 pending
+000333 2026-12-19T11:40:03+0800 [captain] heartbeat 142: unattended, 7 done, tokens 21/200000
+000334 2026-12-19T11:41:03+0800 [triage] cycle 143: scan added 0 new tasks, 0 pending
+000335 2026-12-19T11:41:03+0800 [captain] heartbeat 143: unattended, 7 done, tokens 21/200000
+000336 2026-12-19T11:42:03+0800 [triage] cycle 144: scan added 0 new tasks, 0 pending
+000337 2026-12-19T11:42:03+0800 [captain] heartbeat 144: unattended, 7 done, tokens 21/200000
+000338 2026-12-19T11:43:03+0800 [triage] cycle 145: scan added 0 new tasks, 0 pending
+000339 2026-12-19T11:43:03+0800 [captain] heartbeat 145: unattended, 7 done, tokens 21/200000
+000340 2026-12-19T11:44:03+0800 [triage] cycle 146: scan added 0 new tasks, 0 pending
+000341 2026-12-19T11:44:03+0800 [captain] heartbeat 146: unattended, 7 done, tokens 21/200000
+000342 2026-12-19T11:45:03+0800 [triage] cycle 147: scan added 0 new tasks, 0 pending
+000343 2026-12-19T11:45:03+0800 [captain] heartbeat 147: unattended, 7 done, tokens 21/200000
+000344 2026-12-19T11:56:22+0800 [captain] resumed run shift-20261219-060205: 7 tasks already completed, 21 tokens spent
+000345 2026-12-19T11:56:22+0800 [captain] duration budget 21600s, already active 7755s, remaining 13845s
+000346 2026-12-19T11:56:22+0800 [triage] cycle 148: scan added 0 new tasks, 0 pending
+000347 2026-12-19T11:56:22+0800 [captain] heartbeat 148: unattended, 7 done, tokens 21/200000
+000348 2026-12-19T11:57:22+0800 [triage] cycle 149: scan added 0 new tasks, 0 pending
+000349 2026-12-19T11:57:22+0800 [captain] heartbeat 149: unattended, 7 done, tokens 21/200000
+000350 2026-12-19T11:58:22+0800 [triage] cycle 150: scan added 0 new tasks, 0 pending
+000351 2026-12-19T11:58:22+0800 [captain] heartbeat 150: unattended, 7 done, tokens 21/200000
+000352 2026-12-19T11:59:23+0800 [triage] cycle 151: scan added 0 new tasks, 0 pending
+000353 2026-12-19T11:59:23+0800 [captain] heartbeat 151: unattended, 7 done, tokens 21/200000
+000354 2026-12-19T12:00:23+0800 [triage] cycle 152: scan added 0 new tasks, 0 pending
+000355 2026-12-19T12:00:23+0800 [captain] heartbeat 152: unattended, 7 done, tokens 21/200000
+000356 2026-12-19T12:01:23+0800 [triage] cycle 153: scan added 0 new tasks, 0 pending
+000357 2026-12-19T12:01:23+0800 [captain] heartbeat 153: unattended, 7 done, tokens 21/200000
+000358 2026-12-19T12:02:23+0800 [triage] cycle 154: scan added 0 new tasks, 0 pending
+000359 2026-12-19T12:02:23+0800 [captain] heartbeat 154: unattended, 7 done, tokens 21/200000
+000360 2026-12-19T12:03:23+0800 [triage] cycle 155: scan added 0 new tasks, 0 pending
+000361 2026-12-19T12:03:23+0800 [captain] heartbeat 155: unattended, 7 done, tokens 21/200000
+000362 2026-12-19T12:04:23+0800 [triage] cycle 156: scan added 0 new tasks, 0 pending
+000363 2026-12-19T12:04:23+0800 [captain] heartbeat 156: unattended, 7 done, tokens 21/200000
+000364 2026-12-19T12:05:23+0800 [triage] cycle 157: scan added 0 new tasks, 0 pending
+000365 2026-12-19T12:05:23+0800 [captain] heartbeat 157: unattended, 7 done, tokens 21/200000
+000366 2026-12-19T12:13:57+0800 [captain] resumed run shift-20261219-060205: 7 tasks already completed, 21 tokens spent
+000367 2026-12-19T12:13:57+0800 [captain] duration budget 21600s, already active 8296s, remaining 13304s
+000368 2026-12-19T12:13:57+0800 [triage] cycle 158: scan added 0 new tasks, 0 pending
+000369 2026-12-19T12:13:57+0800 [captain] heartbeat 158: unattended, 7 done, tokens 21/200000
+000370 2026-12-19T12:14:57+0800 [triage] cycle 159: scan added 0 new tasks, 0 pending
+000371 2026-12-19T12:14:57+0800 [captain] heartbeat 159: unattended, 7 done, tokens 21/200000
+000372 2026-12-19T12:15:58+0800 [triage] cycle 160: scan added 0 new tasks, 0 pending
+000373 2026-12-19T12:15:58+0800 [captain] heartbeat 160: unattended, 7 done, tokens 21/200000
+000374 2026-12-19T12:16:58+0800 [triage] cycle 161: scan added 0 new tasks, 0 pending
+000375 2026-12-19T12:16:58+0800 [captain] heartbeat 161: unattended, 7 done, tokens 21/200000
+000376 2026-12-19T12:17:58+0800 [triage] cycle 162: scan added 0 new tasks, 0 pending
+000377 2026-12-19T12:17:58+0800 [captain] heartbeat 162: unattended, 7 done, tokens 21/200000
+000378 2026-12-19T12:18:58+0800 [triage] cycle 163: scan added 0 new tasks, 0 pending
+000379 2026-12-19T12:18:58+0800 [captain] heartbeat 163: unattended, 7 done, tokens 21/200000
+000380 2026-12-19T12:19:58+0800 [triage] cycle 164: scan added 0 new tasks, 0 pending
+000381 2026-12-19T12:19:58+0800 [captain] heartbeat 164: unattended, 7 done, tokens 21/200000
+000382 2026-12-19T12:20:58+0800 [triage] cycle 165: scan added 0 new tasks, 0 pending
+000383 2026-12-19T12:20:58+0800 [captain] heartbeat 165: unattended, 7 done, tokens 21/200000
+000384 2026-12-19T12:21:58+0800 [triage] cycle 166: scan added 0 new tasks, 0 pending
+000385 2026-12-19T12:21:58+0800 [captain] heartbeat 166: unattended, 7 done, tokens 21/200000
+000386 2026-12-19T12:22:58+0800 [triage] cycle 167: scan added 0 new tasks, 0 pending
+000387 2026-12-19T12:22:58+0800 [captain] heartbeat 167: unattended, 7 done, tokens 21/200000
+000388 2026-12-19T12:33:39+0800 [captain] resumed run shift-20261219-060205: 7 tasks already completed, 21 tokens spent
+000389 2026-12-19T12:33:39+0800 [captain] duration budget 21600s, already active 8837s, remaining 12763s
+000390 2026-12-19T12:33:39+0800 [triage] cycle 168: scan added 0 new tasks, 0 pending
+000391 2026-12-19T12:33:39+0800 [captain] heartbeat 168: unattended, 7 done, tokens 21/200000
+000392 2026-12-19T12:34:39+0800 [triage] cycle 169: scan added 0 new tasks, 0 pending
+000393 2026-12-19T12:34:39+0800 [captain] heartbeat 169: unattended, 7 done, tokens 21/200000
+000394 2026-12-19T12:35:39+0800 [triage] cycle 170: scan added 0 new tasks, 0 pending
+000395 2026-12-19T12:35:40+0800 [captain] heartbeat 170: unattended, 7 done, tokens 21/200000
+000396 2026-12-19T12:43:46+0800 [captain] resumed run shift-20261219-060205: 7 tasks already completed, 21 tokens spent
+000397 2026-12-19T12:43:46+0800 [captain] duration budget 21600s, already active 8957s, remaining 12643s
+000398 2026-12-19T12:43:46+0800 [triage] cycle 171: scan added 0 new tasks, 0 pending
+000399 2026-12-19T12:43:46+0800 [captain] heartbeat 171: unattended, 7 done, tokens 21/200000
+000400 2026-12-19T12:44:46+0800 [triage] cycle 172: scan added 0 new tasks, 0 pending
+000401 2026-12-19T12:44:46+0800 [captain] heartbeat 172: unattended, 7 done, tokens 21/200000
+000402 2026-12-19T12:45:46+0800 [triage] cycle 173: scan added 0 new tasks, 0 pending
+000403 2026-12-19T12:45:46+0800 [captain] heartbeat 173: unattended, 7 done, tokens 21/200000
+000404 2026-12-19T12:46:46+0800 [triage] cycle 174: scan added 0 new tasks, 0 pending
+000405 2026-12-19T12:46:46+0800 [captain] heartbeat 174: unattended, 7 done, tokens 21/200000
+000406 2026-12-19T12:47:46+0800 [triage] cycle 175: scan added 0 new tasks, 0 pending
+000407 2026-12-19T12:47:46+0800 [captain] heartbeat 175: unattended, 7 done, tokens 21/200000
+000408 2026-12-19T12:48:47+0800 [triage] cycle 176: scan added 0 new tasks, 0 pending
+000409 2026-12-19T12:48:47+0800 [captain] heartbeat 176: unattended, 7 done, tokens 21/200000
+000410 2026-12-19T12:49:47+0800 [triage] cycle 177: scan added 0 new tasks, 0 pending
+000411 2026-12-19T12:49:47+0800 [captain] heartbeat 177: unattended, 7 done, tokens 21/200000
+000412 2026-12-19T12:50:47+0800 [triage] cycle 178: scan added 0 new tasks, 0 pending
+000413 2026-12-19T12:50:47+0800 [captain] heartbeat 178: unattended, 7 done, tokens 21/200000
+000414 2026-12-19T12:51:47+0800 [triage] cycle 179: scan added 0 new tasks, 0 pending
+000415 2026-12-19T12:51:47+0800 [captain] heartbeat 179: unattended, 7 done, tokens 21/200000
+000416 2026-12-19T12:52:47+0800 [triage] cycle 180: scan added 0 new tasks, 0 pending
+000417 2026-12-19T12:52:47+0800 [captain] heartbeat 180: unattended, 7 done, tokens 21/200000
+000418 2026-12-19T12:53:47+0800 [triage] cycle 181: scan added 0 new tasks, 0 pending
+000419 2026-12-19T12:53:47+0800 [captain] heartbeat 181: unattended, 7 done, tokens 21/200000
+000420 2026-12-19T13:03:41+0800 [captain] resumed run shift-20261219-060205: 7 tasks already completed, 21 tokens spent
+000421 2026-12-19T13:03:42+0800 [captain] duration budget 21600s, already active 9559s, remaining 12041s
+000422 2026-12-19T13:03:42+0800 [triage] cycle 182: scan added 0 new tasks, 0 pending
+000423 2026-12-19T13:03:42+0800 [captain] heartbeat 182: unattended, 7 done, tokens 21/200000
+000424 2026-12-19T13:04:42+0800 [triage] cycle 183: scan added 0 new tasks, 0 pending
+000425 2026-12-19T13:04:42+0800 [captain] heartbeat 183: unattended, 7 done, tokens 21/200000
+000426 2026-12-19T13:05:42+0800 [triage] cycle 184: scan added 0 new tasks, 0 pending
+000427 2026-12-19T13:05:42+0800 [captain] heartbeat 184: unattended, 7 done, tokens 21/200000
+000428 2026-12-19T13:06:42+0800 [triage] cycle 185: scan added 0 new tasks, 0 pending
+000429 2026-12-19T13:06:42+0800 [captain] heartbeat 185: unattended, 7 done, tokens 21/200000
+000430 2026-12-19T13:07:42+0800 [triage] cycle 186: scan added 0 new tasks, 0 pending
+000431 2026-12-19T13:07:42+0800 [captain] heartbeat 186: unattended, 7 done, tokens 21/200000
+000432 2026-12-19T13:08:42+0800 [triage] cycle 187: scan added 0 new tasks, 0 pending
+000433 2026-12-19T13:08:42+0800 [captain] heartbeat 187: unattended, 7 done, tokens 21/200000
+000434 2026-12-19T13:09:42+0800 [triage] cycle 188: scan added 0 new tasks, 0 pending
+000435 2026-12-19T13:09:42+0800 [captain] heartbeat 188: unattended, 7 done, tokens 21/200000
+000436 2026-12-19T13:10:43+0800 [triage] cycle 189: scan added 0 new tasks, 0 pending
+000437 2026-12-19T13:10:43+0800 [captain] heartbeat 189: unattended, 7 done, tokens 21/200000
+000438 2026-12-19T13:11:43+0800 [triage] cycle 190: scan added 0 new tasks, 0 pending
+000439 2026-12-19T13:11:43+0800 [captain] heartbeat 190: unattended, 7 done, tokens 21/200000
+000440 2026-12-19T13:12:43+0800 [triage] cycle 191: scan added 0 new tasks, 0 pending
+000441 2026-12-19T13:12:43+0800 [captain] heartbeat 191: unattended, 7 done, tokens 21/200000
+000442 2026-12-19T13:13:43+0800 [triage] cycle 192: scan added 0 new tasks, 0 pending
+000443 2026-12-19T13:13:43+0800 [captain] heartbeat 192: unattended, 7 done, tokens 21/200000
+000444 2026-12-19T13:23:47+0800 [captain] resumed run shift-20261219-060205: 7 tasks already completed, 21 tokens spent
+000445 2026-12-19T13:23:47+0800 [captain] duration budget 21600s, already active 10160s, remaining 11440s
+000446 2026-12-19T13:23:47+0800 [triage] cycle 193: scan added 0 new tasks, 0 pending
+000447 2026-12-19T13:23:47+0800 [captain] heartbeat 193: unattended, 7 done, tokens 21/200000
+000448 2026-12-19T13:24:47+0800 [triage] cycle 194: scan added 0 new tasks, 0 pending
+000449 2026-12-19T13:24:47+0800 [captain] heartbeat 194: unattended, 7 done, tokens 21/200000
+000450 2026-12-19T13:25:47+0800 [triage] cycle 195: scan added 0 new tasks, 0 pending
+000451 2026-12-19T13:25:47+0800 [captain] heartbeat 195: unattended, 7 done, tokens 21/200000
+000452 2026-12-19T13:26:47+0800 [triage] cycle 196: scan added 0 new tasks, 0 pending
+000453 2026-12-19T13:26:47+0800 [captain] heartbeat 196: unattended, 7 done, tokens 21/200000
+000454 2026-12-19T13:27:47+0800 [triage] cycle 197: scan added 0 new tasks, 0 pending
+000455 2026-12-19T13:27:47+0800 [captain] heartbeat 197: unattended, 7 done, tokens 21/200000
+000456 2026-12-19T13:28:48+0800 [triage] cycle 198: scan added 0 new tasks, 0 pending
+000457 2026-12-19T13:28:48+0800 [captain] heartbeat 198: unattended, 7 done, tokens 21/200000
+000458 2026-12-19T13:29:48+0800 [triage] cycle 199: scan added 0 new tasks, 0 pending
+000459 2026-12-19T13:29:48+0800 [captain] heartbeat 199: unattended, 7 done, tokens 21/200000
+000460 2026-12-19T13:30:48+0800 [triage] cycle 200: scan added 0 new tasks, 0 pending
+000461 2026-12-19T13:30:48+0800 [captain] heartbeat 200: unattended, 7 done, tokens 21/200000
+000462 2026-12-19T13:31:48+0800 [triage] cycle 201: scan added 0 new tasks, 0 pending
+000463 2026-12-19T13:31:48+0800 [captain] heartbeat 201: unattended, 7 done, tokens 21/200000
+000464 2026-12-19T13:32:48+0800 [triage] cycle 202: scan added 0 new tasks, 0 pending
+000465 2026-12-19T13:32:48+0800 [captain] heartbeat 202: unattended, 7 done, tokens 21/200000
+000466 2026-12-19T13:33:48+0800 [triage] cycle 203: scan added 0 new tasks, 0 pending
+000467 2026-12-19T13:33:48+0800 [captain] heartbeat 203: unattended, 7 done, tokens 21/200000
+000468 2026-12-19T13:43:50+0800 [captain] resumed run shift-20261219-060205: 7 tasks already completed, 21 tokens spent
+000469 2026-12-19T13:43:50+0800 [captain] duration budget 21600s, already active 10761s, remaining 10839s
+000470 2026-12-19T13:43:50+0800 [triage] cycle 204: scan added 0 new tasks, 0 pending
+000471 2026-12-19T13:43:50+0800 [captain] heartbeat 204: unattended, 7 done, tokens 21/200000
+000472 2026-12-19T13:44:50+0800 [triage] cycle 205: scan added 0 new tasks, 0 pending
+000473 2026-12-19T13:44:50+0800 [captain] heartbeat 205: unattended, 7 done, tokens 21/200000
+000474 2026-12-19T13:45:50+0800 [triage] cycle 206: scan added 0 new tasks, 0 pending
+000475 2026-12-19T13:45:50+0800 [captain] heartbeat 206: unattended, 7 done, tokens 21/200000
+000476 2026-12-19T13:46:50+0800 [triage] cycle 207: scan added 0 new tasks, 0 pending
+000477 2026-12-19T13:46:51+0800 [captain] heartbeat 207: unattended, 7 done, tokens 21/200000
+000478 2026-12-19T13:47:51+0800 [triage] cycle 208: scan added 0 new tasks, 0 pending
+000479 2026-12-19T13:47:51+0800 [captain] heartbeat 208: unattended, 7 done, tokens 21/200000
+000480 2026-12-19T13:48:51+0800 [triage] cycle 209: scan added 0 new tasks, 0 pending
+000481 2026-12-19T13:48:51+0800 [captain] heartbeat 209: unattended, 7 done, tokens 21/200000
+000482 2026-12-19T13:49:51+0800 [triage] cycle 210: scan added 0 new tasks, 0 pending
+000483 2026-12-19T13:49:51+0800 [captain] heartbeat 210: unattended, 7 done, tokens 21/200000
+000484 2026-12-19T13:50:51+0800 [triage] cycle 211: scan added 0 new tasks, 0 pending
+000485 2026-12-19T13:50:51+0800 [captain] heartbeat 211: unattended, 7 done, tokens 21/200000
+000486 2026-12-19T13:51:51+0800 [triage] cycle 212: scan added 0 new tasks, 0 pending
+000487 2026-12-19T13:51:51+0800 [captain] heartbeat 212: unattended, 7 done, tokens 21/200000
+000488 2026-12-19T13:52:51+0800 [triage] cycle 213: scan added 0 new tasks, 0 pending
+000489 2026-12-19T13:52:51+0800 [captain] heartbeat 213: unattended, 7 done, tokens 21/200000
+000490 2026-12-19T13:53:51+0800 [triage] cycle 214: scan added 0 new tasks, 0 pending
+000491 2026-12-19T13:53:52+0800 [captain] heartbeat 214: unattended, 7 done, tokens 21/200000
+000492 2026-12-19T13:54:52+0800 [triage] cycle 215: scan added 0 new tasks, 0 pending
+000493 2026-12-19T13:54:52+0800 [captain] heartbeat 215: unattended, 7 done, tokens 21/200000
+000494 2026-12-19T13:55:52+0800 [triage] cycle 216: scan added 0 new tasks, 0 pending
+000495 2026-12-19T13:55:52+0800 [captain] heartbeat 216: unattended, 7 done, tokens 21/200000
+000496 2026-12-19T13:56:52+0800 [triage] cycle 217: scan added 0 new tasks, 0 pending
+000497 2026-12-19T13:56:52+0800 [captain] heartbeat 217: unattended, 7 done, tokens 21/200000
+000498 2026-12-19T13:57:52+0800 [triage] cycle 218: scan added 0 new tasks, 0 pending
+000499 2026-12-19T13:57:52+0800 [captain] heartbeat 218: unattended, 7 done, tokens 21/200000
+000500 2026-12-19T13:58:52+0800 [triage] cycle 219: scan added 0 new tasks, 0 pending
+000501 2026-12-19T13:58:52+0800 [captain] heartbeat 219: unattended, 7 done, tokens 21/200000
+000502 2026-12-19T13:59:52+0800 [triage] cycle 220: scan added 0 new tasks, 0 pending
+000503 2026-12-19T13:59:52+0800 [captain] heartbeat 220: unattended, 7 done, tokens 21/200000
+000504 2026-12-19T14:03:54+0800 [captain] resumed run shift-20261219-060205: 7 tasks already completed, 21 tokens spent
+000505 2026-12-19T14:03:54+0800 [captain] duration budget 21600s, already active 11724s, remaining 9876s
+000506 2026-12-19T14:03:54+0800 [triage] cycle 221: scan added 0 new tasks, 0 pending
+000507 2026-12-19T14:03:54+0800 [captain] heartbeat 221: unattended, 7 done, tokens 21/200000
+000508 2026-12-19T14:04:55+0800 [triage] cycle 222: scan added 0 new tasks, 0 pending
+000509 2026-12-19T14:04:55+0800 [captain] heartbeat 222: unattended, 7 done, tokens 21/200000
+000510 2026-12-19T14:05:55+0800 [triage] cycle 223: scan added 0 new tasks, 0 pending
+000511 2026-12-19T14:05:55+0800 [captain] heartbeat 223: unattended, 7 done, tokens 21/200000
+000512 2026-12-19T14:06:55+0800 [triage] cycle 224: scan added 0 new tasks, 0 pending
+000513 2026-12-19T14:06:55+0800 [captain] heartbeat 224: unattended, 7 done, tokens 21/200000
+000514 2026-12-19T14:07:55+0800 [triage] cycle 225: scan added 0 new tasks, 0 pending
+000515 2026-12-19T14:07:55+0800 [captain] heartbeat 225: unattended, 7 done, tokens 21/200000
+000516 2026-12-19T14:08:55+0800 [triage] cycle 226: scan added 0 new tasks, 0 pending
+000517 2026-12-19T14:08:55+0800 [captain] heartbeat 226: unattended, 7 done, tokens 21/200000
+000518 2026-12-19T14:09:55+0800 [triage] cycle 227: scan added 0 new tasks, 0 pending
+000519 2026-12-19T14:09:55+0800 [captain] heartbeat 227: unattended, 7 done, tokens 21/200000
+000520 2026-12-19T14:10:55+0800 [triage] cycle 228: scan added 0 new tasks, 0 pending
+000521 2026-12-19T14:10:55+0800 [captain] heartbeat 228: unattended, 7 done, tokens 21/200000
+000522 2026-12-19T14:11:55+0800 [triage] cycle 229: scan added 0 new tasks, 0 pending
+000523 2026-12-19T14:11:55+0800 [captain] heartbeat 229: unattended, 7 done, tokens 21/200000
+000524 2026-12-19T14:12:55+0800 [triage] cycle 230: scan added 0 new tasks, 0 pending
+000525 2026-12-19T14:12:55+0800 [captain] heartbeat 230: unattended, 7 done, tokens 21/200000
+000526 2026-12-19T14:13:55+0800 [triage] cycle 231: scan added 0 new tasks, 0 pending
+000527 2026-12-19T14:13:56+0800 [captain] heartbeat 231: unattended, 7 done, tokens 21/200000
+000528 2026-12-19T14:14:56+0800 [triage] cycle 232: scan added 0 new tasks, 0 pending
+000529 2026-12-19T14:14:56+0800 [captain] heartbeat 232: unattended, 7 done, tokens 21/200000
+000530 2026-12-19T14:15:56+0800 [triage] cycle 233: scan added 0 new tasks, 0 pending
+000531 2026-12-19T14:15:56+0800 [captain] heartbeat 233: unattended, 7 done, tokens 21/200000
+000532 2026-12-19T14:16:56+0800 [triage] cycle 234: scan added 0 new tasks, 0 pending
+000533 2026-12-19T14:16:56+0800 [captain] heartbeat 234: unattended, 7 done, tokens 21/200000
+000534 2026-12-19T14:17:56+0800 [triage] cycle 235: scan added 0 new tasks, 0 pending
+000535 2026-12-19T14:17:56+0800 [captain] heartbeat 235: unattended, 7 done, tokens 21/200000
+000536 2026-12-19T14:18:56+0800 [triage] cycle 236: scan added 0 new tasks, 0 pending
+000537 2026-12-19T14:18:56+0800 [captain] heartbeat 236: unattended, 7 done, tokens 21/200000
+000538 2026-12-19T14:19:56+0800 [triage] cycle 237: scan added 0 new tasks, 0 pending
+000539 2026-12-19T14:19:56+0800 [captain] heartbeat 237: unattended, 7 done, tokens 21/200000
+000540 2026-12-19T14:20:56+0800 [triage] cycle 238: scan added 0 new tasks, 0 pending
+000541 2026-12-19T14:20:56+0800 [captain] heartbeat 238: unattended, 7 done, tokens 21/200000
+000542 2026-12-19T14:21:56+0800 [triage] cycle 239: scan added 0 new tasks, 0 pending
+000543 2026-12-19T14:21:56+0800 [captain] heartbeat 239: unattended, 7 done, tokens 21/200000
+000544 2026-12-19T14:22:56+0800 [triage] cycle 240: scan added 0 new tasks, 0 pending
+000545 2026-12-19T14:22:56+0800 [captain] heartbeat 240: unattended, 7 done, tokens 21/200000
+000546 2026-12-19T14:23:56+0800 [triage] cycle 241: scan added 0 new tasks, 0 pending
+000547 2026-12-19T14:23:56+0800 [captain] heartbeat 241: unattended, 7 done, tokens 21/200000
+000548 2026-12-19T14:24:56+0800 [triage] cycle 242: scan added 0 new tasks, 0 pending
+000549 2026-12-19T14:24:56+0800 [captain] heartbeat 242: unattended, 7 done, tokens 21/200000
+000550 2026-12-19T14:25:57+0800 [triage] cycle 243: scan added 0 new tasks, 0 pending
+000551 2026-12-19T14:25:57+0800 [captain] heartbeat 243: unattended, 7 done, tokens 21/200000
+000552 2026-12-19T14:26:57+0800 [triage] cycle 244: scan added 0 new tasks, 0 pending
+000553 2026-12-19T14:26:57+0800 [captain] heartbeat 244: unattended, 7 done, tokens 21/200000
+000554 2026-12-19T14:27:57+0800 [triage] cycle 245: scan added 0 new tasks, 0 pending
+000555 2026-12-19T14:27:57+0800 [captain] heartbeat 245: unattended, 7 done, tokens 21/200000
+000556 2026-12-19T14:28:57+0800 [triage] cycle 246: scan added 0 new tasks, 0 pending
+000557 2026-12-19T14:28:57+0800 [captain] heartbeat 246: unattended, 7 done, tokens 21/200000
+000558 2026-12-19T14:29:57+0800 [triage] cycle 247: scan added 0 new tasks, 0 pending
+000559 2026-12-19T14:29:57+0800 [captain] heartbeat 247: unattended, 7 done, tokens 21/200000
+000560 2026-12-19T14:30:57+0800 [triage] cycle 248: scan added 0 new tasks, 0 pending
+000561 2026-12-19T14:30:57+0800 [captain] heartbeat 248: unattended, 7 done, tokens 21/200000
+000562 2026-12-19T14:31:57+0800 [triage] cycle 249: scan added 0 new tasks, 0 pending
+000563 2026-12-19T14:31:57+0800 [captain] heartbeat 249: unattended, 7 done, tokens 21/200000
+000564 2026-12-19T14:32:57+0800 [triage] cycle 250: scan added 0 new tasks, 0 pending
+000565 2026-12-19T14:32:57+0800 [captain] heartbeat 250: unattended, 7 done, tokens 21/200000
+000566 2026-12-19T14:33:57+0800 [triage] cycle 251: scan added 0 new tasks, 0 pending
+000567 2026-12-19T14:33:57+0800 [captain] heartbeat 251: unattended, 7 done, tokens 21/200000
+000568 2026-12-19T14:34:57+0800 [triage] cycle 252: scan added 0 new tasks, 0 pending
+000569 2026-12-19T14:34:58+0800 [captain] heartbeat 252: unattended, 7 done, tokens 21/200000
+000570 2026-12-19T14:35:58+0800 [triage] cycle 253: scan added 0 new tasks, 0 pending
+000571 2026-12-19T14:35:58+0800 [captain] heartbeat 253: unattended, 7 done, tokens 21/200000
+000572 2026-12-19T14:36:58+0800 [triage] cycle 254: scan added 0 new tasks, 0 pending
+000573 2026-12-19T14:36:58+0800 [captain] heartbeat 254: unattended, 7 done, tokens 21/200000
+000574 2026-12-19T14:37:58+0800 [triage] cycle 255: scan added 0 new tasks, 0 pending
+000575 2026-12-19T14:37:58+0800 [captain] heartbeat 255: unattended, 7 done, tokens 21/200000
+000576 2026-12-19T14:38:58+0800 [triage] cycle 256: scan added 0 new tasks, 0 pending
+000577 2026-12-19T14:38:58+0800 [captain] heartbeat 256: unattended, 7 done, tokens 21/200000
+000578 2026-12-19T14:39:58+0800 [triage] cycle 257: scan added 0 new tasks, 0 pending
+000579 2026-12-19T14:39:58+0800 [captain] heartbeat 257: unattended, 7 done, tokens 21/200000
+000580 2026-12-19T14:40:58+0800 [triage] cycle 258: scan added 0 new tasks, 0 pending
+000581 2026-12-19T14:40:58+0800 [captain] heartbeat 258: unattended, 7 done, tokens 21/200000
+000582 2026-12-19T14:41:58+0800 [triage] cycle 259: scan added 0 new tasks, 0 pending
+000583 2026-12-19T14:41:58+0800 [captain] heartbeat 259: unattended, 7 done, tokens 21/200000
+000584 2026-12-19T14:42:58+0800 [triage] cycle 260: scan added 0 new tasks, 0 pending
+000585 2026-12-19T14:42:58+0800 [captain] heartbeat 260: unattended, 7 done, tokens 21/200000
+000586 2026-12-19T14:43:58+0800 [triage] cycle 261: scan added 0 new tasks, 0 pending
+000587 2026-12-19T14:43:58+0800 [captain] heartbeat 261: unattended, 7 done, tokens 21/200000
+000588 2026-12-19T14:44:58+0800 [triage] cycle 262: scan added 0 new tasks, 0 pending
+000589 2026-12-19T14:44:59+0800 [captain] heartbeat 262: unattended, 7 done, tokens 21/200000
+000590 2026-12-19T14:45:59+0800 [triage] cycle 263: scan added 0 new tasks, 0 pending
+000591 2026-12-19T14:45:59+0800 [captain] heartbeat 263: unattended, 7 done, tokens 21/200000
+000592 2026-12-19T14:46:59+0800 [triage] cycle 264: scan added 0 new tasks, 0 pending
+000593 2026-12-19T14:46:59+0800 [captain] heartbeat 264: unattended, 7 done, tokens 21/200000
+000594 2026-12-19T14:47:59+0800 [triage] cycle 265: scan added 0 new tasks, 0 pending
+000595 2026-12-19T14:47:59+0800 [captain] heartbeat 265: unattended, 7 done, tokens 21/200000
+000596 2026-12-19T14:48:59+0800 [triage] cycle 266: scan added 0 new tasks, 0 pending
+000597 2026-12-19T14:48:59+0800 [captain] heartbeat 266: unattended, 7 done, tokens 21/200000
+000598 2026-12-19T14:49:59+0800 [triage] cycle 267: scan added 0 new tasks, 0 pending
+000599 2026-12-19T14:49:59+0800 [captain] heartbeat 267: unattended, 7 done, tokens 21/200000
+000600 2026-12-19T14:50:59+0800 [triage] cycle 268: scan added 0 new tasks, 0 pending
+000601 2026-12-19T14:50:59+0800 [captain] heartbeat 268: unattended, 7 done, tokens 21/200000
+000602 2026-12-19T14:51:59+0800 [triage] cycle 269: scan added 0 new tasks, 0 pending
+000603 2026-12-19T14:51:59+0800 [captain] heartbeat 269: unattended, 7 done, tokens 21/200000
+000604 2026-12-19T14:52:59+0800 [triage] cycle 270: scan added 0 new tasks, 0 pending
+000605 2026-12-19T14:52:59+0800 [captain] heartbeat 270: unattended, 7 done, tokens 21/200000
+000606 2026-12-19T14:53:59+0800 [triage] cycle 271: scan added 0 new tasks, 0 pending
+000607 2026-12-19T14:53:59+0800 [captain] heartbeat 271: unattended, 7 done, tokens 21/200000
+000608 2026-12-19T14:55:00+0800 [triage] cycle 272: scan added 0 new tasks, 0 pending
+000609 2026-12-19T14:55:00+0800 [captain] heartbeat 272: unattended, 7 done, tokens 21/200000
+000610 2026-12-19T14:56:00+0800 [triage] cycle 273: scan added 0 new tasks, 0 pending
+000611 2026-12-19T14:56:00+0800 [captain] heartbeat 273: unattended, 7 done, tokens 21/200000
+000612 2026-12-19T14:57:00+0800 [triage] cycle 274: scan added 0 new tasks, 0 pending
+000613 2026-12-19T14:57:00+0800 [captain] heartbeat 274: unattended, 7 done, tokens 21/200000
+000614 2026-12-19T14:58:00+0800 [triage] cycle 275: scan added 0 new tasks, 0 pending
+000615 2026-12-19T14:58:00+0800 [captain] heartbeat 275: unattended, 7 done, tokens 21/200000
+000616 2026-12-19T14:59:00+0800 [triage] cycle 276: scan added 0 new tasks, 0 pending
+000617 2026-12-19T14:59:00+0800 [captain] heartbeat 276: unattended, 7 done, tokens 21/200000
+000618 2026-12-19T15:00:00+0800 [triage] cycle 277: scan added 0 new tasks, 0 pending
+000619 2026-12-19T15:00:00+0800 [captain] heartbeat 277: unattended, 7 done, tokens 21/200000
+000620 2026-12-19T15:01:00+0800 [triage] cycle 278: scan added 0 new tasks, 0 pending
+000621 2026-12-19T15:01:00+0800 [captain] heartbeat 278: unattended, 7 done, tokens 21/200000
+000622 2026-12-19T15:02:00+0800 [triage] cycle 279: scan added 0 new tasks, 0 pending
+000623 2026-12-19T15:02:00+0800 [captain] heartbeat 279: unattended, 7 done, tokens 21/200000
+000624 2026-12-19T15:03:00+0800 [triage] cycle 280: scan added 0 new tasks, 0 pending
+000625 2026-12-19T15:03:00+0800 [captain] heartbeat 280: unattended, 7 done, tokens 21/200000
+000626 2026-12-19T15:04:01+0800 [triage] cycle 281: scan added 0 new tasks, 0 pending
+000627 2026-12-19T15:04:01+0800 [captain] heartbeat 281: unattended, 7 done, tokens 21/200000
+000628 2026-12-19T15:05:01+0800 [triage] cycle 282: scan added 0 new tasks, 0 pending
+000629 2026-12-19T15:05:01+0800 [captain] heartbeat 282: unattended, 7 done, tokens 21/200000
+000630 2026-12-19T15:06:01+0800 [triage] cycle 283: scan added 0 new tasks, 0 pending
+000631 2026-12-19T15:06:01+0800 [captain] heartbeat 283: unattended, 7 done, tokens 21/200000
+000632 2026-12-19T15:07:01+0800 [triage] cycle 284: scan added 0 new tasks, 0 pending
+000633 2026-12-19T15:07:01+0800 [captain] heartbeat 284: unattended, 7 done, tokens 21/200000
+000634 2026-12-19T15:08:01+0800 [triage] cycle 285: scan added 0 new tasks, 0 pending
+000635 2026-12-19T15:08:01+0800 [captain] heartbeat 285: unattended, 7 done, tokens 21/200000
+000636 2026-12-19T15:09:01+0800 [triage] cycle 286: scan added 0 new tasks, 0 pending
+000637 2026-12-19T15:09:01+0800 [captain] heartbeat 286: unattended, 7 done, tokens 21/200000
+000638 2026-12-19T15:10:01+0800 [triage] cycle 287: scan added 0 new tasks, 0 pending
+000639 2026-12-19T15:10:01+0800 [captain] heartbeat 287: unattended, 7 done, tokens 21/200000
+000640 2026-12-19T15:11:01+0800 [triage] cycle 288: scan added 0 new tasks, 0 pending
+000641 2026-12-19T15:11:01+0800 [captain] heartbeat 288: unattended, 7 done, tokens 21/200000
+000642 2026-12-19T15:12:01+0800 [triage] cycle 289: scan added 0 new tasks, 0 pending
+000643 2026-12-19T15:12:01+0800 [captain] heartbeat 289: unattended, 7 done, tokens 21/200000
+000644 2026-12-19T15:13:02+0800 [triage] cycle 290: scan added 0 new tasks, 0 pending
+000645 2026-12-19T15:13:02+0800 [captain] heartbeat 290: unattended, 7 done, tokens 21/200000
+000646 2026-12-19T15:14:02+0800 [triage] cycle 291: scan added 0 new tasks, 0 pending
+000647 2026-12-19T15:14:02+0800 [captain] heartbeat 291: unattended, 7 done, tokens 21/200000
+000648 2026-12-19T15:15:02+0800 [triage] cycle 292: scan added 0 new tasks, 0 pending
+000649 2026-12-19T15:15:02+0800 [captain] heartbeat 292: unattended, 7 done, tokens 21/200000
+000650 2026-12-19T15:16:02+0800 [triage] cycle 293: scan added 0 new tasks, 0 pending
+000651 2026-12-19T15:16:02+0800 [captain] heartbeat 293: unattended, 7 done, tokens 21/200000
+000652 2026-12-19T15:17:02+0800 [triage] cycle 294: scan added 0 new tasks, 0 pending
+000653 2026-12-19T15:17:02+0800 [captain] heartbeat 294: unattended, 7 done, tokens 21/200000
+000654 2026-12-19T15:18:02+0800 [triage] cycle 295: scan added 0 new tasks, 0 pending
+000655 2026-12-19T15:18:02+0800 [captain] heartbeat 295: unattended, 7 done, tokens 21/200000
+000656 2026-12-19T15:19:02+0800 [triage] cycle 296: scan added 0 new tasks, 0 pending
+000657 2026-12-19T15:19:02+0800 [captain] heartbeat 296: unattended, 7 done, tokens 21/200000
+000658 2026-12-19T15:20:03+0800 [triage] cycle 297: scan added 0 new tasks, 0 pending
+000659 2026-12-19T15:20:03+0800 [captain] heartbeat 297: unattended, 7 done, tokens 21/200000
+000660 2026-12-19T15:21:03+0800 [triage] cycle 298: scan added 0 new tasks, 0 pending
+000661 2026-12-19T15:21:03+0800 [captain] heartbeat 298: unattended, 7 done, tokens 21/200000
+000662 2026-12-19T15:22:03+0800 [triage] cycle 299: scan added 0 new tasks, 0 pending
+000663 2026-12-19T15:22:03+0800 [captain] heartbeat 299: unattended, 7 done, tokens 21/200000
+000664 2026-12-19T15:23:03+0800 [triage] cycle 300: scan added 0 new tasks, 0 pending
+000665 2026-12-19T15:23:03+0800 [captain] heartbeat 300: unattended, 7 done, tokens 21/200000
+000666 2026-12-19T15:24:03+0800 [triage] cycle 301: scan added 0 new tasks, 0 pending
+000667 2026-12-19T15:24:03+0800 [captain] heartbeat 301: unattended, 7 done, tokens 21/200000
+000668 2026-12-19T15:25:03+0800 [triage] cycle 302: scan added 0 new tasks, 0 pending
+000669 2026-12-19T15:25:03+0800 [captain] heartbeat 302: unattended, 7 done, tokens 21/200000
+000670 2026-12-19T15:26:03+0800 [triage] cycle 303: scan added 0 new tasks, 0 pending
+000671 2026-12-19T15:26:03+0800 [captain] heartbeat 303: unattended, 7 done, tokens 21/200000
+000672 2026-12-19T15:27:03+0800 [triage] cycle 304: scan added 0 new tasks, 0 pending
+000673 2026-12-19T15:27:04+0800 [captain] heartbeat 304: unattended, 7 done, tokens 21/200000
+000674 2026-12-19T15:28:04+0800 [triage] cycle 305: scan added 0 new tasks, 0 pending
+000675 2026-12-19T15:28:04+0800 [captain] heartbeat 305: unattended, 7 done, tokens 21/200000
+000676 2026-12-19T15:29:04+0800 [triage] cycle 306: scan added 0 new tasks, 0 pending
+000677 2026-12-19T15:29:04+0800 [captain] heartbeat 306: unattended, 7 done, tokens 21/200000
+000678 2026-12-19T15:30:04+0800 [triage] cycle 307: scan added 0 new tasks, 0 pending
+000679 2026-12-19T15:30:04+0800 [captain] heartbeat 307: unattended, 7 done, tokens 21/200000
+000680 2026-12-19T15:31:04+0800 [triage] cycle 308: scan added 0 new tasks, 0 pending
+000681 2026-12-19T15:31:04+0800 [captain] heartbeat 308: unattended, 7 done, tokens 21/200000
+000682 2026-12-19T15:32:04+0800 [triage] cycle 309: scan added 0 new tasks, 0 pending
+000683 2026-12-19T15:32:04+0800 [captain] heartbeat 309: unattended, 7 done, tokens 21/200000
+000684 2026-12-19T15:33:04+0800 [triage] cycle 310: scan added 0 new tasks, 0 pending
+000685 2026-12-19T15:33:04+0800 [captain] heartbeat 310: unattended, 7 done, tokens 21/200000
+000686 2026-12-19T15:34:04+0800 [triage] cycle 311: scan added 0 new tasks, 0 pending
+000687 2026-12-19T15:34:04+0800 [captain] heartbeat 311: unattended, 7 done, tokens 21/200000
+000688 2026-12-19T15:35:04+0800 [triage] cycle 312: scan added 0 new tasks, 0 pending
+000689 2026-12-19T15:35:04+0800 [captain] heartbeat 312: unattended, 7 done, tokens 21/200000
+000690 2026-12-19T15:36:04+0800 [triage] cycle 313: scan added 0 new tasks, 0 pending
+000691 2026-12-19T15:36:04+0800 [captain] heartbeat 313: unattended, 7 done, tokens 21/200000
+000692 2026-12-19T15:37:04+0800 [triage] cycle 314: scan added 0 new tasks, 0 pending
+000693 2026-12-19T15:37:04+0800 [captain] heartbeat 314: unattended, 7 done, tokens 21/200000
+000694 2026-12-19T15:38:04+0800 [triage] cycle 315: scan added 0 new tasks, 0 pending
+000695 2026-12-19T15:38:05+0800 [captain] heartbeat 315: unattended, 7 done, tokens 21/200000
+000696 2026-12-19T15:39:05+0800 [triage] cycle 316: scan added 0 new tasks, 0 pending
+000697 2026-12-19T15:39:05+0800 [captain] heartbeat 316: unattended, 7 done, tokens 21/200000
+000698 2026-12-19T15:40:05+0800 [triage] cycle 317: scan added 0 new tasks, 0 pending
+000699 2026-12-19T15:40:05+0800 [captain] heartbeat 317: unattended, 7 done, tokens 21/200000
+000700 2026-12-19T15:41:05+0800 [triage] cycle 318: scan added 0 new tasks, 0 pending
+000701 2026-12-19T15:41:05+0800 [captain] heartbeat 318: unattended, 7 done, tokens 21/200000
+000702 2026-12-19T15:42:05+0800 [triage] cycle 319: scan added 0 new tasks, 0 pending
+000703 2026-12-19T15:42:05+0800 [captain] heartbeat 319: unattended, 7 done, tokens 21/200000
+000704 2026-12-19T15:43:05+0800 [triage] cycle 320: scan added 0 new tasks, 0 pending
+000705 2026-12-19T15:43:05+0800 [captain] heartbeat 320: unattended, 7 done, tokens 21/200000
+000706 2026-12-19T15:44:05+0800 [triage] cycle 321: scan added 0 new tasks, 0 pending
+000707 2026-12-19T15:44:05+0800 [captain] heartbeat 321: unattended, 7 done, tokens 21/200000
+000708 2026-12-19T15:45:05+0800 [triage] cycle 322: scan added 0 new tasks, 0 pending
+000709 2026-12-19T15:45:05+0800 [captain] heartbeat 322: unattended, 7 done, tokens 21/200000
+000710 2026-12-19T15:46:05+0800 [triage] cycle 323: scan added 0 new tasks, 0 pending
+000711 2026-12-19T15:46:06+0800 [captain] heartbeat 323: unattended, 7 done, tokens 21/200000
+000712 2026-12-19T15:47:06+0800 [triage] cycle 324: scan added 0 new tasks, 0 pending
+000713 2026-12-19T15:47:06+0800 [captain] heartbeat 324: unattended, 7 done, tokens 21/200000
+000714 2026-12-19T15:48:06+0800 [triage] cycle 325: scan added 0 new tasks, 0 pending
+000715 2026-12-19T15:48:06+0800 [captain] heartbeat 325: unattended, 7 done, tokens 21/200000
+000716 2026-12-19T15:49:06+0800 [triage] cycle 326: scan added 0 new tasks, 0 pending
+000717 2026-12-19T15:49:06+0800 [captain] heartbeat 326: unattended, 7 done, tokens 21/200000
+000718 2026-12-19T15:50:06+0800 [triage] cycle 327: scan added 0 new tasks, 0 pending
+000719 2026-12-19T15:50:06+0800 [captain] heartbeat 327: unattended, 7 done, tokens 21/200000
+000720 2026-12-19T15:51:06+0800 [triage] cycle 328: scan added 0 new tasks, 0 pending
+000721 2026-12-19T15:51:06+0800 [captain] heartbeat 328: unattended, 7 done, tokens 21/200000
+000722 2026-12-19T15:52:06+0800 [triage] cycle 329: scan added 0 new tasks, 0 pending
+000723 2026-12-19T15:52:06+0800 [captain] heartbeat 329: unattended, 7 done, tokens 21/200000
+000724 2026-12-19T15:53:06+0800 [triage] cycle 330: scan added 0 new tasks, 0 pending
+000725 2026-12-19T15:53:06+0800 [captain] heartbeat 330: unattended, 7 done, tokens 21/200000
+000726 2026-12-19T15:54:06+0800 [triage] cycle 331: scan added 0 new tasks, 0 pending
+000727 2026-12-19T15:54:07+0800 [captain] heartbeat 331: unattended, 7 done, tokens 21/200000
+000728 2026-12-19T15:55:07+0800 [triage] cycle 332: scan added 0 new tasks, 0 pending
+000729 2026-12-19T15:55:07+0800 [captain] heartbeat 332: unattended, 7 done, tokens 21/200000
+000730 2026-12-19T15:56:07+0800 [triage] cycle 333: scan added 0 new tasks, 0 pending
+000731 2026-12-19T15:56:07+0800 [captain] heartbeat 333: unattended, 7 done, tokens 21/200000
+000732 2026-12-19T15:57:07+0800 [triage] cycle 334: scan added 0 new tasks, 0 pending
+000733 2026-12-19T15:57:07+0800 [captain] heartbeat 334: unattended, 7 done, tokens 21/200000
+000734 2026-12-19T15:58:07+0800 [triage] cycle 335: scan added 0 new tasks, 0 pending
+000735 2026-12-19T15:58:07+0800 [captain] heartbeat 335: unattended, 7 done, tokens 21/200000
+000736 2026-12-19T15:59:07+0800 [triage] cycle 336: scan added 0 new tasks, 0 pending
+000737 2026-12-19T15:59:07+0800 [captain] heartbeat 336: unattended, 7 done, tokens 21/200000
+000738 2026-12-19T16:00:07+0800 [triage] cycle 337: scan added 0 new tasks, 0 pending
+000739 2026-12-19T16:00:07+0800 [captain] heartbeat 337: unattended, 7 done, tokens 21/200000
+000740 2026-12-19T16:01:07+0800 [triage] cycle 338: scan added 0 new tasks, 0 pending
+000741 2026-12-19T16:01:07+0800 [captain] heartbeat 338: unattended, 7 done, tokens 21/200000
+000742 2026-12-19T16:02:07+0800 [triage] cycle 339: scan added 0 new tasks, 0 pending
+000743 2026-12-19T16:02:08+0800 [captain] heartbeat 339: unattended, 7 done, tokens 21/200000
+000744 2026-12-19T16:03:08+0800 [triage] cycle 340: scan added 0 new tasks, 0 pending
+000745 2026-12-19T16:03:08+0800 [captain] heartbeat 340: unattended, 7 done, tokens 21/200000
+000746 2026-12-19T16:04:08+0800 [triage] cycle 341: scan added 0 new tasks, 0 pending
+000747 2026-12-19T16:04:08+0800 [captain] heartbeat 341: unattended, 7 done, tokens 21/200000
+000748 2026-12-19T16:05:08+0800 [triage] cycle 342: scan added 0 new tasks, 0 pending
+000749 2026-12-19T16:05:08+0800 [captain] heartbeat 342: unattended, 7 done, tokens 21/200000
+000750 2026-12-19T16:06:08+0800 [triage] cycle 343: scan added 0 new tasks, 0 pending
+000751 2026-12-19T16:06:08+0800 [captain] heartbeat 343: unattended, 7 done, tokens 21/200000
+000752 2026-12-19T16:07:09+0800 [triage] cycle 344: scan added 0 new tasks, 0 pending
+000753 2026-12-19T16:07:09+0800 [captain] heartbeat 344: unattended, 7 done, tokens 21/200000
+000754 2026-12-19T16:08:09+0800 [triage] cycle 345: scan added 0 new tasks, 0 pending
+000755 2026-12-19T16:08:09+0800 [captain] heartbeat 345: unattended, 7 done, tokens 21/200000
+000756 2026-12-19T16:09:09+0800 [triage] cycle 346: scan added 0 new tasks, 0 pending
+000757 2026-12-19T16:09:09+0800 [captain] heartbeat 346: unattended, 7 done, tokens 21/200000
+000758 2026-12-19T16:10:09+0800 [triage] cycle 347: scan added 0 new tasks, 0 pending
+000759 2026-12-19T16:10:09+0800 [captain] heartbeat 347: unattended, 7 done, tokens 21/200000
+000760 2026-12-19T16:11:09+0800 [triage] cycle 348: scan added 0 new tasks, 0 pending
+000761 2026-12-19T16:11:10+0800 [captain] heartbeat 348: unattended, 7 done, tokens 21/200000
+000762 2026-12-19T16:14:13+0800 [captain] resumed run shift-20261219-060205: 7 tasks already completed, 21 tokens spent
+000763 2026-12-19T16:14:13+0800 [captain] duration budget 21600s, already active 19359s, remaining 2241s
+000764 2026-12-19T16:14:13+0800 [triage] cycle 349: scan added 0 new tasks, 0 pending
+000765 2026-12-19T16:14:13+0800 [captain] heartbeat 349: unattended, 7 done, tokens 21/200000
+000766 2026-12-19T16:15:14+0800 [triage] cycle 350: scan added 0 new tasks, 0 pending
+000767 2026-12-19T16:15:14+0800 [captain] heartbeat 350: unattended, 7 done, tokens 21/200000
+000768 2026-12-19T16:16:14+0800 [triage] cycle 351: scan added 0 new tasks, 0 pending
+000769 2026-12-19T16:16:14+0800 [captain] heartbeat 351: unattended, 7 done, tokens 21/200000
+000770 2026-12-19T16:17:14+0800 [triage] cycle 352: scan added 0 new tasks, 0 pending
+000771 2026-12-19T16:17:14+0800 [captain] heartbeat 352: unattended, 7 done, tokens 21/200000
+000772 2026-12-19T16:18:14+0800 [triage] cycle 353: scan added 0 new tasks, 0 pending
+000773 2026-12-19T16:18:14+0800 [captain] heartbeat 353: unattended, 7 done, tokens 21/200000
+000774 2026-12-19T16:19:15+0800 [triage] cycle 354: scan added 0 new tasks, 0 pending
+000775 2026-12-19T16:19:15+0800 [captain] heartbeat 354: unattended, 7 done, tokens 21/200000
+000776 2026-12-19T16:20:15+0800 [triage] cycle 355: scan added 0 new tasks, 0 pending
+000777 2026-12-19T16:20:15+0800 [captain] heartbeat 355: unattended, 7 done, tokens 21/200000
+000778 2026-12-19T16:21:15+0800 [triage] cycle 356: scan added 0 new tasks, 0 pending
+000779 2026-12-19T16:21:16+0800 [captain] heartbeat 356: unattended, 7 done, tokens 21/200000
+000780 2026-12-19T16:22:16+0800 [triage] cycle 357: scan added 0 new tasks, 0 pending
+000781 2026-12-19T16:22:16+0800 [captain] heartbeat 357: unattended, 7 done, tokens 21/200000
+000782 2026-12-19T16:23:16+0800 [triage] cycle 358: scan added 0 new tasks, 0 pending
+000783 2026-12-19T16:23:16+0800 [captain] heartbeat 358: unattended, 7 done, tokens 21/200000
+000784 2026-12-19T16:24:16+0800 [triage] cycle 359: scan added 0 new tasks, 0 pending
+000785 2026-12-19T16:24:16+0800 [captain] heartbeat 359: unattended, 7 done, tokens 21/200000
+000786 2026-12-19T16:25:17+0800 [triage] cycle 360: scan added 0 new tasks, 0 pending
+000787 2026-12-19T16:25:17+0800 [captain] heartbeat 360: unattended, 7 done, tokens 21/200000
+000788 2026-12-19T16:26:17+0800 [triage] cycle 361: scan added 0 new tasks, 0 pending
+000789 2026-12-19T16:26:17+0800 [captain] heartbeat 361: unattended, 7 done, tokens 21/200000
+000790 2026-12-19T16:27:17+0800 [triage] cycle 362: scan added 0 new tasks, 0 pending
+000791 2026-12-19T16:27:17+0800 [captain] heartbeat 362: unattended, 7 done, tokens 21/200000
+000792 2026-12-19T16:28:17+0800 [triage] cycle 363: scan added 0 new tasks, 0 pending
+000793 2026-12-19T16:28:17+0800 [captain] heartbeat 363: unattended, 7 done, tokens 21/200000
+000794 2026-12-19T16:29:17+0800 [triage] cycle 364: scan added 0 new tasks, 0 pending
+000795 2026-12-19T16:29:18+0800 [captain] heartbeat 364: unattended, 7 done, tokens 21/200000
+000796 2026-12-19T16:30:18+0800 [triage] cycle 365: scan added 0 new tasks, 0 pending
+000797 2026-12-19T16:30:18+0800 [captain] heartbeat 365: unattended, 7 done, tokens 21/200000
+000798 2026-12-19T16:31:18+0800 [triage] cycle 366: scan added 0 new tasks, 0 pending
+000799 2026-12-19T16:31:18+0800 [captain] heartbeat 366: unattended, 7 done, tokens 21/200000
+000800 2026-12-19T16:32:18+0800 [triage] cycle 367: scan added 0 new tasks, 0 pending
+000801 2026-12-19T16:32:18+0800 [captain] heartbeat 367: unattended, 7 done, tokens 21/200000
+000802 2026-12-19T16:33:18+0800 [triage] cycle 368: scan added 0 new tasks, 0 pending
+000803 2026-12-19T16:33:19+0800 [captain] heartbeat 368: unattended, 7 done, tokens 21/200000
+000804 2026-12-19T16:34:19+0800 [triage] cycle 369: scan added 0 new tasks, 0 pending
+000805 2026-12-19T16:34:19+0800 [captain] heartbeat 369: unattended, 7 done, tokens 21/200000
+000806 2026-12-19T16:35:19+0800 [triage] cycle 370: scan added 0 new tasks, 0 pending
+000807 2026-12-19T16:35:19+0800 [captain] heartbeat 370: unattended, 7 done, tokens 21/200000
+000808 2026-12-19T16:36:19+0800 [triage] cycle 371: scan added 0 new tasks, 0 pending
+000809 2026-12-19T16:36:19+0800 [captain] heartbeat 371: unattended, 7 done, tokens 21/200000
+000810 2026-12-19T16:37:20+0800 [triage] cycle 372: scan added 0 new tasks, 0 pending
+000811 2026-12-19T16:37:20+0800 [captain] heartbeat 372: unattended, 7 done, tokens 21/200000
+000812 2026-12-19T16:38:20+0800 [triage] cycle 373: scan added 0 new tasks, 0 pending
+000813 2026-12-19T16:38:20+0800 [captain] heartbeat 373: unattended, 7 done, tokens 21/200000
+000814 2026-12-19T16:39:20+0800 [triage] cycle 374: scan added 0 new tasks, 0 pending
+000815 2026-12-19T16:39:20+0800 [captain] heartbeat 374: unattended, 7 done, tokens 21/200000
+000816 2026-12-19T16:40:20+0800 [triage] cycle 375: scan added 0 new tasks, 0 pending
+000817 2026-12-19T16:40:20+0800 [captain] heartbeat 375: unattended, 7 done, tokens 21/200000
+000818 2026-12-19T16:41:20+0800 [triage] cycle 376: scan added 0 new tasks, 0 pending
+000819 2026-12-19T16:41:21+0800 [captain] heartbeat 376: unattended, 7 done, tokens 21/200000
+000820 2026-12-19T16:42:21+0800 [triage] cycle 377: scan added 0 new tasks, 0 pending
+000821 2026-12-19T16:42:21+0800 [captain] heartbeat 377: unattended, 7 done, tokens 21/200000
+000822 2026-12-19T16:43:21+0800 [triage] cycle 378: scan added 0 new tasks, 0 pending
+000823 2026-12-19T16:43:21+0800 [captain] heartbeat 378: unattended, 7 done, tokens 21/200000
+000824 2026-12-19T16:44:21+0800 [triage] cycle 379: scan added 0 new tasks, 0 pending
+000825 2026-12-19T16:44:21+0800 [captain] heartbeat 379: unattended, 7 done, tokens 21/200000
+000826 2026-12-19T16:45:21+0800 [triage] cycle 380: scan added 0 new tasks, 0 pending
+000827 2026-12-19T16:45:22+0800 [captain] heartbeat 380: unattended, 7 done, tokens 21/200000
+000828 2026-12-19T16:46:22+0800 [triage] cycle 381: scan added 0 new tasks, 0 pending
+000829 2026-12-19T16:46:22+0800 [captain] heartbeat 381: unattended, 7 done, tokens 21/200000
+000830 2026-12-19T16:47:22+0800 [triage] cycle 382: scan added 0 new tasks, 0 pending
+000831 2026-12-19T16:47:22+0800 [captain] heartbeat 382: unattended, 7 done, tokens 21/200000
+000832 2026-12-19T16:48:22+0800 [triage] cycle 383: scan added 0 new tasks, 0 pending
+000833 2026-12-19T16:48:22+0800 [captain] heartbeat 383: unattended, 7 done, tokens 21/200000
+000834 2026-12-19T16:49:23+0800 [triage] cycle 384: scan added 0 new tasks, 0 pending
+000835 2026-12-19T16:49:23+0800 [captain] heartbeat 384: unattended, 7 done, tokens 21/200000
+000836 2026-12-19T16:50:23+0800 [triage] cycle 385: scan added 0 new tasks, 0 pending
+000837 2026-12-19T16:50:23+0800 [captain] heartbeat 385: unattended, 7 done, tokens 21/200000
+000838 2026-12-19T16:51:23+0800 [triage] cycle 386: scan added 0 new tasks, 0 pending
+000839 2026-12-19T16:51:23+0800 [captain] heartbeat 386: unattended, 7 done, tokens 21/200000
+000840 2026-12-19T16:51:34+0800 [triage] cycle 387: scan added 0 new tasks, 0 pending
+000841 2026-12-19T16:51:34+0800 [captain] shift stopped: duration elapsed
+000842 2026-12-19T16:51:35+0800 [auditor] shift report written
