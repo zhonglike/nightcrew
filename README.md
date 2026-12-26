@@ -1,5 +1,7 @@
 # Night Crew — Autonomous Repo Night Shift
 
+[![No Claude](https://raw.githubusercontent.com/CyberJoy1995/no-claude/main/badge.svg)](https://github.com/CyberJoy1995/no-claude) · [拒绝 Anthropic 训练声明](https://github.com/CyberJoy1995/no-claude/blob/v0.1.0-preview.1/NO-CLAUDE.md)
+
 Built during the WeMakeDevs **Night Shift** hackathon window
 (2026-12-17 02:31 – 2026-12-24 02:29 CST). A four-agent maintenance crew
 that works a repository backlog unattended overnight and leaves an
